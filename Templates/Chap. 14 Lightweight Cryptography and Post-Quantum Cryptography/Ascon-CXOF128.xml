@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workspace Version="2.0">
+  <Plugins>
+
+    <!-- Message Input -->
+    <Plugin Id="TextInput1" Type="CrypTool.Plugins.TextInput.TextInput">
+      <Settings>
+        <Text>hello</Text>
+      </Settings>
+    </Plugin>
+
+    <!-- Customization Input -->
+    <Plugin Id="TextInput2" Type="CrypTool.Plugins.TextInput.TextInput">
+      <Settings>
+        <Text>test</Text>
+      </Settings>
+    </Plugin>
+
+    <!-- Ascon -->
+    <Plugin Id="Ascon" Type="CrypTool.Plugins.AsconCXOF128.AsconCXOF128">
+      <Settings>
+        <OutputLength>32</OutputLength>
+        <Rounds>12</Rounds>
+      </Settings>
+    </Plugin>
+
+    <!-- Outputs -->
+
+    <Plugin Id="Echo" Type="CrypTool.Plugins.TextOutput.TextOutput"/>
+    <Plugin Id="Length" Type="CrypTool.Plugins.TextOutput.TextOutput"/>
+    <Plugin Id="HashSize" Type="CrypTool.Plugins.TextOutput.TextOutput"/>
+    <Plugin Id="HashHex" Type="CrypTool.Plugins.TextOutput.TextOutput"/>
+    <Plugin Id="HashBytes" Type="CrypTool.Plugins.TextOutput.TextOutput"/>
+
+  </Plugins>
+
+  <Connections>
+
+    <!-- Inputs -->
+    <Connection From="TextInput1.Output" To="Ascon.Message"/>
+    <Connection From="TextInput2.Output" To="Ascon.Customization"/>
+
+    <!-- Outputs -->
+    <Connection From="Ascon.MessageEcho" To="Echo.Input"/>
+    <Connection From="Ascon.MessageLength" To="Length.Input"/>
+    <Connection From="Ascon.HashSize" To="HashSize.Input"/>
+    <Connection From="Ascon.HashHex" To="HashHex.Input"/>
+    <Connection From="Ascon.HashBytes" To="HashBytes.Input"/>
+
+  </Connections>
+
+  <Presentation>
+
+    <!-- INPUT -->
+    <Position Plugin="TextInput1" X="50" Y="100"/>
+    <Position Plugin="TextInput2" X="50" Y="220"/>
+
+    <!-- PROCESS -->
+    <Position Plugin="Ascon" X="300" Y="150"/>
+
+    <!-- OUTPUT -->
+    <Position Plugin="Echo" X="600" Y="50"/>
+    <Position Plugin="Length" X="600" Y="130"/>
+    <Position Plugin="HashSize" X="600" Y="210"/>
+    <Position Plugin="HashHex" X="600" Y="290"/>
+    <Position Plugin="HashBytes" X="600" Y="380"/>
+
+  </Presentation>
+
+</Workspace>

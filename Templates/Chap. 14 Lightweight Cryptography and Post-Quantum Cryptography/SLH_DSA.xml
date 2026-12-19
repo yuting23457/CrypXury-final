@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Template>
+
+  <Title>
+    SLH-DSA Signature Simulation
+  </Title>
+
+  <Category>
+    Protocols
+  </Category>
+
+  <Description>
+    Demonstrates a simplified stateless hash-based post-quantum signature workflow.
+  </Description>
+
+</Template>

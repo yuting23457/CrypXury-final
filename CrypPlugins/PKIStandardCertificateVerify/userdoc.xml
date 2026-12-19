@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <title>PKI Standard Certificate Verify</title>
+  <summary>
+    Verifies a real standard X.509 certificate with .NET X509Certificate2 and X509Chain.
+  </summary>
+  <description>
+    This component receives an X.509 DER certificate encoded as Base64, validates its format,
+    validity period, trust chain, optional key usage, optional extended key usage, and displays
+    standard certificate details for teaching certificate verification.
+  </description>
+</documentation>

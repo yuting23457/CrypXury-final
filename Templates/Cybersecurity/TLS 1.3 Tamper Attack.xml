@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TemplateDescription language="zh-TW">
+  <Title>TLS 1.3 Tamper Attack</Title>
+  <Description>在加密後的 TLS Record 第六個位元組執行 XOR 0xFF，對比正常傳輸成功與竄改後驗證失敗。</Description>
+  <Icon>TLS13_Tamper_Attack.png</Icon>
+  <Category>TLS 1.3</Category>
+</TemplateDescription>

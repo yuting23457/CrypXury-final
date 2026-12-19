@@ -1,0 +1,310 @@
+<UserControl x:Class="CrypTool.Plugins.PKIAdventure.PKIAdventurePresentation"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             MinWidth="720"
+             MinHeight="500"
+             Background="#FBF1E7">
+    <UserControl.Resources>
+        <Style x:Key="PrimaryButton" TargetType="Button">
+            <Setter Property="Background" Value="#573F34"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="16,8"/>
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+        <Style x:Key="SoftButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}">
+            <Setter Property="Background" Value="#FFF0CC"/>
+            <Setter Property="Foreground" Value="#573F34"/>
+            <Setter Property="BorderBrush" Value="#B99B7A"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+        <Style x:Key="TaskCard" TargetType="Border">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#DECDBA"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="14"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+        <Style x:Key="Heading" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#573F34"/>
+            <Setter Property="FontSize" Value="21"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,0,0,8"/>
+        </Style>
+        <Style x:Key="Body" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#573F34"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,0,0,6"/>
+        </Style>
+        <Style x:Key="RouteText" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#573F34"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ScrollViewer HorizontalScrollBarVisibility="Auto"
+                  VerticalScrollBarVisibility="Auto">
+        <Grid Margin="14" MinWidth="690" MinHeight="470">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" Margin="2,0,2,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Text="CrypXury PKI Adventure"
+                               FontSize="26"
+                               FontWeight="Bold"
+                               Foreground="#573F34"/>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="PKI 森林冒險"
+                                   FontSize="15"
+                                   Foreground="#8A6B59"/>
+                        <TextBlock x:Name="CurrentStageText"
+                                   Text="  •  第 1 關：KeyGen"
+                                   FontSize="15"
+                                   FontWeight="SemiBold"
+                                   Foreground="#573F34"/>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="冒險者：" VerticalAlignment="Center" Foreground="#573F34"/>
+                    <TextBox x:Name="NicknameBox"
+                             Width="130"
+                             MaxLength="20"
+                             Text="小熊探險家"
+                             VerticalContentAlignment="Center"
+                             TextChanged="NicknameBox_TextChanged"/>
+                </StackPanel>
+            </Grid>
+
+            <Border Grid.Row="1"
+                    Background="#FFF9F3"
+                    BorderBrush="#DECDBA"
+                    BorderThickness="1"
+                    CornerRadius="8"
+                    Padding="8"
+                    Margin="0,0,0,10">
+                <UniformGrid Columns="6">
+                    <Border x:Name="RouteKeyGen" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="1" Style="{StaticResource RouteText}"/><TextBlock Text="KeyGen" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                    <Border x:Name="RouteCsr" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="2" Style="{StaticResource RouteText}"/><TextBlock Text="CSR" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                    <Border x:Name="RouteRa" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="3" Style="{StaticResource RouteText}"/><TextBlock Text="RA" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                    <Border x:Name="RouteCa" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="4" Style="{StaticResource RouteText}"/><TextBlock Text="CA" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                    <Border x:Name="RouteVerify" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="5" Style="{StaticResource RouteText}"/><TextBlock Text="Verify" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                    <Border x:Name="RouteRevoke" CornerRadius="6" Padding="5" Margin="2">
+                        <StackPanel><TextBlock Text="6" Style="{StaticResource RouteText}"/><TextBlock Text="Revoke" Style="{StaticResource RouteText}"/></StackPanel>
+                    </Border>
+                </UniformGrid>
+            </Border>
+
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="220"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0"
+                        Background="#FFF9F3"
+                        BorderBrush="#DECDBA"
+                        BorderThickness="1"
+                        CornerRadius="8"
+                        Padding="10"
+                        Margin="0,0,10,0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Image x:Name="NpcImage"
+                               Stretch="Uniform"
+                               MaxHeight="250"
+                               Source="/PKIAdventure;component/Images/user.png"/>
+                        <TextBlock x:Name="NpcNameText"
+                                   Grid.Row="1"
+                                   Text="USER 引導員"
+                                   FontWeight="Bold"
+                                   FontSize="16"
+                                   Foreground="#573F34"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,6"/>
+                        <Border Grid.Row="2" Background="#F5DCE5" CornerRadius="6" Padding="9">
+                            <TextBlock x:Name="DialogueText"
+                                       Text="歡迎來到 PKI 森林！先從公鑰與私鑰開始吧。"
+                                       Style="{StaticResource Body}"
+                                       Margin="0"/>
+                        </Border>
+                    </Grid>
+                </Border>
+
+                <Grid Grid.Column="1">
+                    <Grid x:Name="KeyGenPanel">
+                        <StackPanel>
+                            <TextBlock Text="第一關：鑰匙工坊" Style="{StaticResource Heading}"/>
+                            <TextBlock Text="產生一組模擬金鑰，並選出可以公開分享的那一把。" Style="{StaticResource Body}"/>
+                            <Button x:Name="GenerateKeysButton" Content="產生鑰匙" Style="{StaticResource PrimaryButton}" Click="GenerateKeysButton_Click" HorizontalAlignment="Left"/>
+                            <Grid x:Name="KeyCards" Visibility="Collapsed" Margin="0,8,0,0">
+                                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Style="{StaticResource TaskCard}" Background="#DCECF8" Margin="0,0,5,8">
+                                    <StackPanel><TextBlock Text="公開金鑰" FontWeight="Bold" Foreground="#573F34"/><TextBlock Text="PUB-FOR-FOREST-7A31" Style="{StaticResource Body}"/><Button Content="分享這把" Style="{StaticResource SoftButton}" Click="SharePublicButton_Click"/></StackPanel>
+                                </Border>
+                                <Border Grid.Column="1" Style="{StaticResource TaskCard}" Background="#F5DCE5" Margin="5,0,0,8">
+                                    <StackPanel><TextBlock Text="秘密私鑰" FontWeight="Bold" Foreground="#573F34"/><TextBlock Text="PRIVATE-KEEP-SAFE" Style="{StaticResource Body}"/><Button Content="分享這把" Style="{StaticResource SoftButton}" Click="SharePrivateButton_Click"/></StackPanel>
+                                </Border>
+                            </Grid>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="CsrPanel" Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="第二關：憑證申請中心" Style="{StaticResource Heading}"/>
+                            <Border Style="{StaticResource TaskCard}" Background="#F5DCE5">
+                                <StackPanel>
+                                    <TextBlock Text="憑證簽署請求 CSR" FontWeight="Bold" Foreground="#573F34"/>
+                                    <TextBlock x:Name="CsrNameText" Text="申請者：小熊探險家" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="組織：森林學苑" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="公鑰：PUB-FOR-FOREST-7A31" Style="{StaticResource Body}"/>
+                                </StackPanel>
+                            </Border>
+                            <TextBlock Text="要用哪一把鑰匙簽署 CSR？" Style="{StaticResource Body}" FontWeight="SemiBold"/>
+                            <WrapPanel>
+                                <Button Content="使用公鑰簽署" Style="{StaticResource SoftButton}" Click="SignWithPublicButton_Click"/>
+                                <Button Content="使用私鑰簽署" Style="{StaticResource PrimaryButton}" Click="SignWithPrivateButton_Click"/>
+                                <Button x:Name="SubmitCsrButton" Content="送出 CSR" Style="{StaticResource PrimaryButton}" IsEnabled="False" Click="SubmitCsrButton_Click"/>
+                            </WrapPanel>
+                            <Border x:Name="EnvelopeVisual" Background="#FFF0CC" CornerRadius="8" Padding="10" Margin="4,12,4,0" Visibility="Collapsed" HorizontalAlignment="Left">
+                                <TextBlock Text="CSR 信封已送往 RA  ▸" FontWeight="Bold" Foreground="#573F34"/>
+                            </Border>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="RaPanel" Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="第三關：身分審核站" Style="{StaticResource Heading}"/>
+                            <TextBlock Text="請點出兩份資料中不一致的欄位。" Style="{StaticResource Body}"/>
+                            <Grid>
+                                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Style="{StaticResource TaskCard}" Background="#F5DCE5" Margin="0,0,5,8">
+                                    <StackPanel><TextBlock Text="CSR 申請書" FontWeight="Bold"/><TextBlock Text="姓名：冒險者" Style="{StaticResource Body}"/><Button Content="組織：森林學苑" Style="{StaticResource SoftButton}" Click="OrganizationMismatchButton_Click"/></StackPanel>
+                                </Border>
+                                <Border Grid.Column="1" Style="{StaticResource TaskCard}" Background="#DDF1E6" Margin="5,0,0,8">
+                                    <StackPanel><TextBlock Text="身分證明" FontWeight="Bold"/><TextBlock Text="姓名：冒險者" Style="{StaticResource Body}"/><TextBlock Text="組織：森林學院" Style="{StaticResource Body}"/></StackPanel>
+                                </Border>
+                            </Grid>
+                            <TextBlock x:Name="RaDecisionText" Text="等待審核" FontSize="18" FontWeight="Bold" Foreground="#8A6B59"/>
+                            <WrapPanel Margin="0,8,0,0">
+                                <TextBox x:Name="OrganizationCorrectionBox" Width="160" Height="30" IsEnabled="False" VerticalContentAlignment="Center"/>
+                                <Button x:Name="ResubmitRaButton" Content="重新送審" Style="{StaticResource PrimaryButton}" IsEnabled="False" Click="ResubmitRaButton_Click"/>
+                            </WrapPanel>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="CaPanel" Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="第四關：憑證城堡" Style="{StaticResource Heading}"/>
+                            <TextBlock Text="RA 已確認申請資料。請 CA 教授核發模擬憑證。" Style="{StaticResource Body}"/>
+                            <Button Content="核發憑證" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" Click="IssueCertificateButton_Click"/>
+                            <Border x:Name="CertificateVisual" Visibility="Collapsed" Style="{StaticResource TaskCard}" Background="#FFF0CC" Margin="0,12,0,0">
+                                <StackPanel>
+                                    <TextBlock Text="CRYPXURY 模擬數位憑證" FontSize="17" FontWeight="Bold" Foreground="#573F34"/>
+                                    <TextBlock x:Name="CertificateNameText" Text="主體：小熊探險家" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="公鑰識別：PUB-FOR-FOREST-7A31" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="序號：CX-PKI-2026-0001" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="發行者：CrypXury 森林 CA" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="有效期間：2026-01-01 ～ 2027-01-01" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="CA 簽章：SIMULATED-SIGNED" FontWeight="Bold" Foreground="#9B6A00"/>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="VerifyPanel" Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="第五關：憑證驗證" Style="{StaticResource Heading}"/>
+                            <TextBlock Text="請依序完成四項檢查。每一步都會根據遊戲狀態判斷。" Style="{StaticResource Body}"/>
+                            <Button x:Name="VerifyStep1Button" Content="1. CA 簽章與信任鏈" Style="{StaticResource SoftButton}" Click="VerifyStep1Button_Click"/>
+                            <Button x:Name="VerifyStep2Button" Content="2. 憑證有效期間" Style="{StaticResource SoftButton}" IsEnabled="False" Click="VerifyStep2Button_Click"/>
+                            <Button x:Name="VerifyStep3Button" Content="3. 憑證主體與預期用途" Style="{StaticResource SoftButton}" IsEnabled="False" Click="VerifyStep3Button_Click"/>
+                            <Button x:Name="VerifyStep4Button" Content="4. 撤銷狀態" Style="{StaticResource SoftButton}" IsEnabled="False" Click="VerifyStep4Button_Click"/>
+                            <TextBlock x:Name="VerificationResultText" Text="等待檢查" FontSize="22" FontWeight="Bold" Foreground="#8A6B59" HorizontalAlignment="Center" Margin="0,10"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="RevokePanel" Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="第六關：憑證危機處理中心" Style="{StaticResource Heading}"/>
+                            <TextBlock Text="情境：你懷疑私鑰已經洩漏。請撤銷憑證並查詢狀態。" Style="{StaticResource Body}"/>
+                            <Button x:Name="RequestRevokeButton" Content="申請撤銷" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" Click="RequestRevokeButton_Click"/>
+                            <WrapPanel>
+                                <Button x:Name="CrlButton" Content="查詢 CRL" Style="{StaticResource SoftButton}" IsEnabled="False" Click="CrlButton_Click"/>
+                                <Button x:Name="OcspButton" Content="查詢 OCSP" Style="{StaticResource SoftButton}" IsEnabled="False" Click="OcspButton_Click"/>
+                                <Button x:Name="VerifyRevokedButton" Content="再次驗證" Style="{StaticResource PrimaryButton}" IsEnabled="False" Click="VerifyRevokedButton_Click"/>
+                            </WrapPanel>
+                            <TextBlock x:Name="RevocationResultText" Text="憑證狀態：VALID" FontSize="20" FontWeight="Bold" Foreground="#477A57" Margin="4,10"/>
+                            <TextBlock Text="真實系統的 CRL/OCSP 狀態可能受發布、更新與快取時間影響，不一定立即同步。" Style="{StaticResource Body}"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid x:Name="CompletionPanel" Visibility="Collapsed">
+                        <Border Style="{StaticResource TaskCard}" Background="#EAE1F6" HorizontalAlignment="Stretch">
+                            <Grid>
+                                <Grid.ColumnDefinitions><ColumnDefinition Width="150"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                                <Image Source="/PKIAdventure;component/Images/bear.png" Stretch="Uniform" Height="150"/>
+                                <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center">
+                                    <TextBlock Text="恭喜成為 PKI 數位守護者！" Style="{StaticResource Heading}"/>
+                                    <TextBlock x:Name="CompletionNameText" Text="冒險者：小熊探險家" FontSize="16" FontWeight="Bold" Foreground="#573F34"/>
+                                    <TextBlock Text="完成：KeyGen、CSR、RA、CA、Verify、Revoke" Style="{StaticResource Body}"/>
+                                    <TextBlock Text="稱號：PKI 數位守護者" FontSize="18" FontWeight="Bold" Foreground="#7C5E9D"/>
+                                    <TextBlock Text="這是遊戲紀念卡片，不是真實數位憑證。" Style="{StaticResource Body}"/>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </Grid>
+            </Grid>
+
+            <Grid Grid.Row="3" Margin="0,10,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Text="PKI 教學模擬，非真實憑證"
+                               Foreground="#A64B56"
+                               FontWeight="Bold"/>
+                    <Expander x:Name="PrincipleExpander" Header="了解原理" Foreground="#573F34">
+                        <TextBlock x:Name="PrincipleText" Text="公鑰可以分享，私鑰必須由持有人妥善保管。" Style="{StaticResource Body}" MaxWidth="620"/>
+                    </Expander>
+                </StackPanel>
+                <WrapPanel Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button Content="提示" Style="{StaticResource SoftButton}" Click="HintButton_Click"/>
+                    <Button x:Name="NextButton" Content="下一步" Style="{StaticResource PrimaryButton}" IsEnabled="False" Click="NextButton_Click"/>
+                    <Button Content="重新開始" Style="{StaticResource SoftButton}" Click="RestartButton_Click"/>
+                </WrapPanel>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

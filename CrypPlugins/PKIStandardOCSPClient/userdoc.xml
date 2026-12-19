@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <language culture="en">
+    <title>PKI Standard OCSP Client</title>
+    <summary>
+      Sends a standard OCSP request to a responder using HTTP POST and outputs the raw OCSP response.
+    </summary>
+    <description>
+      This component is only the transport layer. It validates the OCSP request structure, sends the DER request bytes,
+      receives the OCSP response bytes, and performs a minimal OCSPResponse structure parse. It does not decide whether
+      the certificate is GOOD, REVOKED, or UNKNOWN.
+    </description>
+  </language>
+</documentation>

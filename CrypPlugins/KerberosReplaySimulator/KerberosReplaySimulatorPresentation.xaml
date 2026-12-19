@@ -1,0 +1,425 @@
+﻿<UserControl
+    x:Class="CrypTool.Plugins.KerberosReplaySimulator.KerberosReplaySimulatorPresentation"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="780"
+    Height="740"
+    FontFamily="jf open 粉圓 2.1, Microsoft JhengHei UI"
+    Foreground="#594338">
+
+    <UserControl.Resources>
+
+        <!-- Rounded buttons -->
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#FFD5BA"/>
+            <Setter Property="Foreground" Value="#594338"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="14,11"/>
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border
+                            x:Name="ButtonBorder"
+                            Background="{TemplateBinding Background}"
+                            CornerRadius="14"
+                            BorderBrush="#D4B6A2"
+                            BorderThickness="1">
+                            <ContentPresenter
+                                Margin="{TemplateBinding Padding}"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter
+                                    TargetName="ButtonBorder"
+                                    Property="Background"
+                                    Value="#FFE9A8"/>
+                            </Trigger>
+
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter
+                                    TargetName="ButtonBorder"
+                                    Property="Opacity"
+                                    Value="0.7"/>
+                            </Trigger>
+
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter
+                                    TargetName="ButtonBorder"
+                                    Property="Opacity"
+                                    Value="0.4"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Person -->
+        <DrawingImage x:Key="PersonIcon">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing
+                        Brush="#594338"
+                        Geometry="M 24,4 A 9,9 0 1 1 24,22 A 9,9 0 1 1 24,4"/>
+                    <GeometryDrawing
+                        Brush="#594338"
+                        Geometry="M 8,44 C 8,21 40,21 40,44 Z"/>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+
+        <!-- Ticket -->
+        <DrawingImage x:Key="TicketIcon">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing
+                        Brush="#FFF6D7"
+                        Geometry="M 3,10 L 45,10 L 45,20
+                                  C 35,20 35,30 45,30
+                                  L 45,40 L 3,40 L 3,30
+                                  C 13,30 13,20 3,20 Z">
+                        <GeometryDrawing.Pen>
+                            <Pen Brush="#594338" Thickness="2"/>
+                        </GeometryDrawing.Pen>
+                    </GeometryDrawing>
+
+                    <GeometryDrawing
+                        Brush="#E6AD51"
+                        Geometry="M 23,15 L 27,22 L 35,23
+                                  L 29,29 L 30,36 L 23,32
+                                  L 16,36 L 17,29 L 11,23
+                                  L 19,22 Z"/>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+
+        <!-- Shield -->
+        <DrawingImage x:Key="ShieldIcon">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing
+                        Brush="#D2EBCB"
+                        Geometry="M 24,3 L 43,11 L 40,29
+                                  Q 36,40 24,47
+                                  Q 12,40 8,29 L 5,11 Z">
+                        <GeometryDrawing.Pen>
+                            <Pen Brush="#594338" Thickness="2"/>
+                        </GeometryDrawing.Pen>
+                    </GeometryDrawing>
+
+                    <GeometryDrawing
+                        Geometry="M 14,24 L 21,31 L 34,17">
+                        <GeometryDrawing.Pen>
+                            <Pen Brush="#527C53" Thickness="4"/>
+                        </GeometryDrawing.Pen>
+                    </GeometryDrawing>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+
+        <!-- Replay arrow -->
+        <DrawingImage x:Key="ReplayIcon">
+            <DrawingImage.Drawing>
+                <DrawingGroup>
+                    <GeometryDrawing
+                        Geometry="M 36,13
+                                  A 17,17 0 1 1 10,13">
+                        <GeometryDrawing.Pen>
+                            <Pen Brush="#A27093" Thickness="5"/>
+                        </GeometryDrawing.Pen>
+                    </GeometryDrawing>
+
+                    <GeometryDrawing
+                        Brush="#A27093"
+                        Geometry="M 24,5 L 41,5 L 41,22 Z"/>
+                </DrawingGroup>
+            </DrawingImage.Drawing>
+        </DrawingImage>
+
+    </UserControl.Resources>
+
+    <Grid Background="#FFF7EB">
+        <ScrollViewer
+            VerticalScrollBarVisibility="Auto"
+            HorizontalScrollBarVisibility="Disabled">
+
+            <StackPanel Margin="24">
+
+                <!-- Title -->
+                <StackPanel
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Margin="0,0,0,8">
+
+                    <Image
+                        Source="{StaticResource ReplayIcon}"
+                        Width="40"
+                        Height="40"
+                        Margin="0,0,12,0"/>
+
+                    <TextBlock
+                        Text="Kerberos 重送挑戰"
+                        FontSize="30"
+                        FontWeight="Bold"
+                        VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <TextBlock
+                    Text="同一份認證資料，再送一次會發生什麼事？"
+                    FontSize="17"
+                    TextAlignment="Center"
+                    TextWrapping="Wrap"
+                    Margin="0,0,0,8"/>
+
+                <TextBlock
+                    Text="教學模擬：使用模擬時間與認證紀錄，不執行票證加解密。"
+                    FontSize="12"
+                    Foreground="#806F62"
+                    TextAlignment="Center"
+                    TextWrapping="Wrap"
+                    Margin="0,0,0,18"/>
+
+                <!-- Scenario selection -->
+                <Border
+                    Background="#FFE4DA"
+                    CornerRadius="18"
+                    Padding="16"
+                    Margin="0,0,0,16">
+
+                    <StackPanel>
+                        <TextBlock
+                            Text="先選一個守門情境"
+                            FontSize="19"
+                            FontWeight="Bold"
+                            Margin="0,0,0,10"/>
+
+                        <ComboBox
+                            x:Name="ScenarioBox"
+                            SelectedIndex="0"
+                            FontSize="16"
+                            Padding="8"
+                            SelectionChanged="ScenarioBox_SelectionChanged">
+
+                            <ComboBoxItem
+                                Content="防護全關：TGS OFF / Server OFF"/>
+                            <ComboBoxItem
+                                Content="TGS 守門：TGS ON / Server OFF"/>
+                            <ComboBoxItem
+                                Content="Server 守門：TGS OFF / Server ON"/>
+                        </ComboBox>
+
+                        <TextBlock
+                            x:Name="ProtectionText"
+                            FontSize="14"
+                            TextWrapping="Wrap"
+                            Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Roles -->
+                <Grid Margin="0,0,0,14">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border
+                        x:Name="ClientBox"
+                        Grid.Column="0"
+                        Background="#DDE3EA"
+                        CornerRadius="20"
+                        Padding="12">
+
+                        <StackPanel>
+                            <Image
+                                Source="{StaticResource PersonIcon}"
+                                Width="38" Height="38"
+                                Margin="0,0,0,8"/>
+                            <TextBlock
+                                Text="Client"
+                                FontSize="17"
+                                FontWeight="Bold"
+                                TextAlignment="Center"/>
+                            <TextBlock
+                                Text="使用者"
+                                FontSize="15"
+                                TextAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <TextBlock
+                        Grid.Column="1"
+                        Text="→"
+                        FontSize="25"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"/>
+
+                    <Border
+                        x:Name="TgsBox"
+                        Grid.Column="2"
+                        Background="#DDE3EA"
+                        CornerRadius="20"
+                        Padding="12">
+
+                        <StackPanel>
+                            <Image
+                                Source="{StaticResource TicketIcon}"
+                                Width="42" Height="38"
+                                Margin="0,0,0,8"/>
+                            <TextBlock
+                                Text="TGS"
+                                FontSize="17"
+                                FontWeight="Bold"
+                                TextAlignment="Center"/>
+                            <TextBlock
+                                Text="發服務票"
+                                FontSize="15"
+                                TextAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <TextBlock
+                        Grid.Column="3"
+                        Text="→"
+                        FontSize="25"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"/>
+
+                    <Border
+                        x:Name="ServerBox"
+                        Grid.Column="4"
+                        Background="#DDE3EA"
+                        CornerRadius="20"
+                        Padding="12">
+
+                        <StackPanel>
+                            <Image
+                                Source="{StaticResource ShieldIcon}"
+                                Width="38" Height="38"
+                                Margin="0,0,0,8"/>
+                            <TextBlock
+                                Text="Server"
+                                FontSize="17"
+                                FontWeight="Bold"
+                                TextAlignment="Center"/>
+                            <TextBlock
+                                Text="驗票與提供服務"
+                                FontSize="15"
+                                TextAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <!-- Controls -->
+                <WrapPanel
+                    HorizontalAlignment="Center"
+                    Margin="0,0,0,14">
+
+                    <Button
+                        x:Name="NormalButton"
+                        Background="#CDE7F4"
+                        Content="① 正常認證一次"
+                        Click="NormalButton_Click"/>
+
+                    <Button
+                        x:Name="ReplayButton"
+                        Background="#E8D8EF"
+                        Click="ReplayButton_Click">
+
+                        <StackPanel Orientation="Horizontal">
+                            <Image
+                                Source="{StaticResource ReplayIcon}"
+                                Width="19" Height="19"
+                                Margin="0,0,6,0"/>
+                            <TextBlock Text="② 重送相同資料"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button
+                        x:Name="NextButton"
+                        Background="#D4EBCB"
+                        Content="下一步 →"
+                        Click="NextButton_Click"/>
+
+                    <Button
+                        Background="#FFE8B1"
+                        Content="重新開始"
+                        Click="ResetButton_Click"/>
+                </WrapPanel>
+
+                <!-- Authentication data -->
+                <Border
+                    Background="#FFFFFF"
+                    BorderBrush="#E7D7C7"
+                    BorderThickness="1"
+                    CornerRadius="16"
+                    Padding="16"
+                    Margin="0,0,0,14">
+
+                    <StackPanel>
+                        <StackPanel
+                            Orientation="Horizontal"
+                            Margin="0,0,0,10">
+                            <Image
+                                Source="{StaticResource TicketIcon}"
+                                Width="25" Height="25"
+                                Margin="0,0,8,0"/>
+                            <TextBlock
+                                Text="這次送出的認證資料"
+                                FontSize="17"
+                                FontWeight="Bold"
+                                VerticalAlignment="Center"/>
+                        </StackPanel>
+
+                        <TextBlock
+                            x:Name="DataText"
+                            FontFamily="Consolas, Microsoft JhengHei UI"
+                            FontSize="14"
+                            TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Result -->
+                <TextBlock
+                    x:Name="ResultText"
+                    FontSize="23"
+                    FontWeight="Bold"
+                    TextWrapping="Wrap"
+                    TextAlignment="Center"
+                    Margin="0,0,0,14"/>
+
+                <!-- Explanation -->
+                <Border
+                    Background="#FFF0C9"
+                    CornerRadius="18"
+                    Padding="18"
+                    Margin="0,0,0,12">
+
+                    <StackPanel>
+                        <TextBlock
+                            Text="小提示：為什麼會這樣呢？"
+                            FontSize="19"
+                            FontWeight="Bold"
+                            Margin="0,0,0,10"/>
+
+                        <TextBlock
+                            x:Name="ExplanationText"
+                            FontSize="17"
+                            LineHeight="28"
+                            TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

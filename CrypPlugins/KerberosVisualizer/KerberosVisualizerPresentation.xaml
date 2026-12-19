@@ -1,0 +1,195 @@
+<UserControl
+    x:Class="CrypTool.Plugins.KerberosVisualizer.KerberosVisualizerPresentation"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="445"
+    Height="390">
+
+    <Grid Background="#EAF4FF" >
+
+        <!-- TITLE -->
+
+        <TextBlock
+            Text="Kerberos Interactive Visualizer"
+            FontSize="20"
+            FontWeight="Bold"
+            HorizontalAlignment="Left"
+            Margin="68,10,0,0" Height="190" VerticalAlignment="Top"/>
+
+        <!-- CLIENT -->
+
+        <Border
+            x:Name="ClientBox"
+            Width="80"
+            Height="50"
+            Background="#90CAF9"
+            CornerRadius="10"
+            HorizontalAlignment="Left"
+            Margin="12,55,0,0"
+            VerticalAlignment="Top">
+
+            <TextBlock
+                Text="Client"
+                FontSize="16"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- AS -->
+
+        <Border
+            x:Name="ASBox"
+            Width="80"
+            Height="50"
+            Background="#FFE082"
+            CornerRadius="10"
+            HorizontalAlignment="Left"
+            Margin="118,55,0,0"
+            VerticalAlignment="Top">
+
+            <TextBlock
+                Text="AS"
+                FontSize="16"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- TGS -->
+
+        <Border
+            x:Name="TGSBox"
+            Width="80"
+            Height="50"
+            Background="#FFCC80"
+            CornerRadius="10"
+            HorizontalAlignment="Left"
+            Margin="242,55,0,0"
+            VerticalAlignment="Top">
+
+            <TextBlock
+                Text="TGS"
+                FontSize="16"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- SERVER -->
+
+        <Border
+            x:Name="ServerBox"
+            Width="80"
+            Height="50"
+            Background="#A5D6A7"
+            CornerRadius="10"
+            HorizontalAlignment="Right"
+            Margin="0,55,10,0"
+            VerticalAlignment="Top">
+
+            <TextBlock
+                Text="Server"
+                FontSize="16"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- STEP -->
+
+        <TextBlock
+            x:Name="StepText"
+            Text="Step 1"
+            FontSize="16"
+            FontWeight="Bold"
+            Margin="40,110,0,0"
+            VerticalAlignment="Top"/>
+
+        <!-- CONTROL BUTTONS -->
+
+        <Button
+            x:Name="PrevButton"
+            Content="◀ Previous"
+            Width="80"
+            Height="20"
+            Margin="242,355,0,0"
+            VerticalAlignment="Top"
+            HorizontalAlignment="Left"
+            Click="PrevButton_Click"/>
+
+        <Button
+            x:Name="NextButton"
+            Content="Next ▶"
+            Width="80"
+            Height="20"
+            Margin="340,355,0,0"
+            VerticalAlignment="Top"
+            HorizontalAlignment="Left"
+            Click="NextButton_Click"/>
+
+        <!-- DESCRIPTION -->
+
+        <TextBlock
+            x:Name="DescriptionText"
+            Text="Client requests TGT"
+            FontSize="16"
+            Margin="40,135,0,0"
+            VerticalAlignment="Top"/>
+
+        <!-- PACKET -->
+
+        <Border
+            Background="White"
+            BorderBrush="Black"
+            BorderThickness="2"
+            Width="380"
+            Height="55"
+            Margin="40,160,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top">
+
+            <TextBlock
+                x:Name="PacketText"
+                Text="IDc || IDtgs || TS1"
+                FontSize="12"
+                TextWrapping="Wrap"
+                Margin="8,8,12,12" RenderTransformOrigin="0.486,1.361"/>
+        </Border>
+
+        <!-- ACTUAL EXECUTION DATA -->
+
+        <TextBlock
+            Text="Actual Execution Data:"
+            FontSize="13"
+            FontWeight="Bold"
+            Margin="40,220,0,0"
+            VerticalAlignment="Top"/>  
+
+       
+        <Border
+        Background="#F7F7F7"
+        BorderBrush="#808080"
+        BorderThickness="1"
+        Width="380"
+        Height="105"
+        Margin="40,242,0,0"
+        HorizontalAlignment="Left"
+        VerticalAlignment="Top">
+
+            <ScrollViewer
+        VerticalScrollBarVisibility="Auto"
+        HorizontalScrollBarVisibility="Auto">
+
+                <TextBlock
+            x:Name="ActualDataText"
+            Text="No execution data"
+            FontSize="12"
+            TextWrapping="Wrap"
+            Margin="8"/>
+            </ScrollViewer>
+
+        </Border>
+
+    </Grid>
+</UserControl>

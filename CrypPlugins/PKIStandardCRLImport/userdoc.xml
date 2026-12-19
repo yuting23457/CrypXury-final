@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Imports a real standard X.509 Certificate Revocation List from DER or PEM files.
+  </summary>
+  <description>
+    The component parses a standard X.509 CRL, displays issuer, update times, CRL number, signature algorithm, and revoked certificate entries, and outputs the canonical CRL DER Base64. It does not support CrypXury .cxcrl teaching CRLs and does not verify the CRL signature without an issuer CA certificate.
+  </description>
+</documentation>

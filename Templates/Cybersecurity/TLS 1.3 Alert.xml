@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TemplateDescription language="zh-TW">
+  <Title>TLS 1.3 Alert</Title>
+  <Description>建立、加密傳送、解密及解析 TLS 1.3 Alert 訊息，觀察 close_notify 與致命警示的差異。</Description>
+  <Icon>TLS13_Alert.png</Icon>
+  <Category>TLS 1.3</Category>
+</TemplateDescription>

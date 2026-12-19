@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <language culture="en"/>
+  <language culture="zh-TW"/>
+  <introduction lang="en">TLS 1.3 Session State Import reads and strictly validates a complete CrypXury .cxtls13 educational session-state file, then publishes the negotiated cipher-suite code and client/server application keys and IVs together.</introduction>
+  <introduction lang="zh-TW">TLS 1.3 工作階段狀態匯入元件會讀取並嚴格驗證完整的 CrypXury .cxtls13 教育用途工作階段狀態檔案，之後一次發布已協商的密碼套件代碼，以及用戶端與伺服器的應用資料金鑰和 IV。</introduction>
+  <usage lang="en">
+    Set Import Path to a .cxtls13 file created by TLS13SessionExport. The component rejects malformed envelopes, missing, duplicate, or unknown fields, invalid hexadecimal data, unsupported TLS versions or cipher suites, incorrect key/IV lengths, and trailing content. No key material is published unless the complete file passes validation.
+
+    WARNING: This file contains plaintext TLS 1.3 application traffic key material. Anyone who obtains it may be able to decrypt or forge records protected by these keys. Use it only with synthetic educational sessions, store it temporarily, and delete it after testing. Real TLS implementations do not transfer session write keys between handshake and record processing through plaintext files.
+
+    .cxtls13 is a CrypXury educational/testing format and is not a standardized TLS file format.
+  </usage>
+  <usage lang="zh-TW">
+    請將 Import Path 設為 TLS13SessionExport 建立的 .cxtls13 檔案。元件會拒絕格式錯誤的封套、缺少、重複或未知欄位、無效十六進位資料、不支援的 TLS 版本或密碼套件、錯誤的金鑰／IV 長度及額外尾隨內容。完整檔案通過驗證前，不會發布任何金鑰材料。
+
+    警告：此檔案包含明文 TLS 1.3 應用資料流量金鑰材料。取得此檔案的人可能可以解密或偽造由這些金鑰保護的紀錄。僅可用於合成的教育工作階段，請暫時保存並在測試後刪除。真實 TLS 實作不會透過明文工作階段狀態檔案，在交握與紀錄處理階段之間傳遞寫入金鑰。
+
+    .cxtls13 是 CrypXury 教育／測試格式，並非標準化 TLS 檔案格式。
+  </usage>
+  <presentation lang="en">There is no dedicated presentation. Session Summary reports only public metadata, lengths, the path, and the security warning; it never displays key or IV values.</presentation>
+  <presentation lang="zh-TW">本元件沒有獨立視覺化介面。Session Summary 僅顯示公開中繼資料、長度、路徑及安全警告，不會顯示金鑰或 IV 值。</presentation>
+</documentation>

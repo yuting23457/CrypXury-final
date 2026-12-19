@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: ElGamal+AES.xml-->
+  <!--Last edited: 2024.11.03-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">ElGamal+AES</title>
+  <summary lang="en">Usage of the <i>ElGama+AES</i></summary>
+  <description lang="en">The ElGamal+AES is a hybrid-encryption template.</description>
+  <keywords>ElGamal</keywords>
+  <replacements lang="en">
+    <replacement key="$p$" value="Prime (p)" label="primeP" toolTip="prime p"/>
+    <replacement key="$g$" value="Generator (g)" label="generator" toolTip="generator g"/>
+    <replacement key="$kg$" value="DSA Key Generator" label="key" toolTip="generate the public key and private key of DSA." />
+    <replacement key="$x$" value="Private Key (x)" label="private key" toolTip="private key x" />
+    <replacement key="$y$" value="Public Key (y)" label="public key" toolTip="public key y" />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$c$" value="converter" label="converter" toolTip="convert the key into decimal number." />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$m$" value="Message (M)" label="message" toolTip="message (plaintext)" />
+    <replacement key="$encrypt$" value="ElGamal Encryption" label="encryption" toolTip="execution of ElGamal encryption." />
+    <replacement key="$decrypt$" value="ElGamal Decryption" label="decryption" toolTip="execution of ElGamal decryption." />
+    <replacement key="$r$" value="Signature (r)" label="signature r" toolTip="signature r" />
+    <replacement key="$s$" value="Signature (s)" label="signature s" toolTip="signature s" />
+    <replacement key="$result$" value="Verification Result" label="result" toolTip="verify result (boolean)" />
+    <replacement key="$attack$" value="Attacker" label="result" toolTip="verify result (boolean)" />
+    <replacement key=$memo$ value="The ElGamal+AES template demonstrates a hybrid encryption scheme that combines the ElGamal and AES algorithms to achieve both security and efficiency. In this scheme, ElGamal is used as a Key Encapsulation Mechanism (KEM) to securely encrypt a random AES session key, which is then used for data encryption. AES, being a fast symmetric algorithm, encrypts the main data efficiently. The ElGamal+AES template shows how to securely transmit data using the best features of both asymmetric (ElGamal) and symmetric (AES) encryption. This approach ensures that the encryption is both highly secure and optimized for large data transfers." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="ElGamal+AES.png" />
+  <relevantPlugins>
+    <plugin name="ElGamal" />
+    <plugin name="ElGamal Key Generator" />
+    <plugin name="ElGamal Parameter Generator" />
+    <plugin name="AES" />
+  </relevantPlugins>
+</sample>

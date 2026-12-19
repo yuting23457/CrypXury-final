@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--File name: CMAC.xml-->
+	<!--Last edited: 2024.09.08-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--Language 'en' starts here:-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<title lang="en">CMAC</title>
+	<summary lang="en">
+		Usage of the <i>CMAC</i> algorithm
+	</summary>
+	<description lang="en">
+		This template shows the usage of the <i>CMAC</i> (Cipher-based Message Authentication Code) algorithm to ensure data integrity and authenticity.
+	</description>
+	<keywords>CMAC, Message Authentication Code, Data Integrity, Encryption</keywords>
+	<replacements lang="en">
+		<replacement key="$Message$" value="Message" />
+		<replacement key="$K$" value="Key" />
+		<replacement key="$msg$" value="On being introduced to somebody, a British person often shakes hands." />
+		<replacement key="$k$" value="3E 17 BA 96 AE 04 CD 3B 99 86 9E 56 F0 AD BF 3A" />
+		<replacement key="$CMAC$" value="CMAC Value" />
+	</replacements>
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--The general section starts here:-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<icon file="CMAC.png" />
+	<relevantPlugins>
+		<plugin name="CMAC" />
+	</relevantPlugins>
+</sample>

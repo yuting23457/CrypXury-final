@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: Lightweight Cryptography and Post-Quantum Cryptography.xml-->
+  <!--Last edited: 2024.11.27-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Lightweight Cryptography and Post-Quantum Cryptography</title>
+  <summary lang="en">Introduction of the <i>Lightweight Cryptography and Post-Quantum Cryptography</i></summary>
+  <description lang="en">The slide of Lightweight Cryptography And Post-Quantum Cryptography.</description>
+  <keywords>Lightweight Cryptography And Post-Quantum Cryptography</keywords>
+  <replacements lang="en">
+    <replacement key="$l$" value="Lightweight Cryptography and Post-Quantum Cryptography" label="Lightweight Cryptography and Post-Quantum Cryptography" toolTip="slide of Lightweight Cryptography and Post-Quantum Cryptography"/>
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Lightweight Cryptography and Post-Quantum Cryptography.png" />
+  <relevantPlugins>
+    <plugin name="Lightweight Cryptography and Post-Quantum Cryptography" />
+  </relevantPlugins>
+</sample>

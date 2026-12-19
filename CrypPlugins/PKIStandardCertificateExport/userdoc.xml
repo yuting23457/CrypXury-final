@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Exports a real standard X.509 certificate from DER Base64 input.
+  </summary>
+  <description>
+    The component validates the input with X509Certificate2 and writes a DER, CER, or PEM certificate file. DER and CER are written as binary DER encoded certificates. PEM wraps the same DER bytes as Base64 between standard certificate markers.
+  </description>
+</documentation>

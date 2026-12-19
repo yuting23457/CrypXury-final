@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+  <title>TLS 1.3 Standard Server Authentication</title>
+  <summary>
+    Constructs the TLS 1.3 server-authentication handshake messages that follow ServerHello: EncryptedExtensions, Certificate, and CertificateVerify.
+  </summary>
+  <description>
+    This component is part of the standards-based CrypXury TLS 1.3 educational flow. It consumes exact serialized ClientHello and ServerHello handshake messages, a Base64-encoded DER X.509 server certificate, and the corresponding CrypXury ECDSA private-key text.
+  </description>
+  <description>
+    The component serializes an empty EncryptedExtensions message for the first-version profile, serializes a leaf-only TLS 1.3 Certificate message containing the exact DER certificate bytes, and creates a real CertificateVerify message using the configured ecdsa_secp256r1_sha256 (default) or ecdsa_secp384r1_sha384 scheme. The selected scheme must have been advertised by the actual ClientHello.
+  </description>
+  <description>
+    Transcript hashing follows the cipher suite selected in the canonical ServerHello: SHA-256 for TLS_AES_128_GCM_SHA256 or SHA-384 for TLS_AES_256_GCM_SHA384. CertificateVerify signing independently follows the configured signature scheme. The cipher-suite hash, ECDHE named group, and certificate signature scheme are not coupled.
+  </description>
+  <description>
+    The server certificate and supplied private key must match the configured CertificateVerify scheme: P-256 for ecdsa_secp256r1_sha256 or P-384 for ecdsa_secp384r1_sha384. The supplied private key is parsed only for signing and key-pair validation. The private key is not copied to output, summary text, or GuiLog.
+  </description>
+  <description>
+    This component validates that the private key corresponds to the certificate public key, checks certificate KeyUsage and ExtendedKeyUsage where present, signs the exact RFC 8446 CertificateVerify input, verifies the generated signature with the certificate public key, and computes transcript hashes through EncryptedExtensions, Certificate, and CertificateVerify.
+  </description>
+  <description>
+    It does not perform X.509 trust-chain validation, hostname validation, CRL checking, or OCSP checking. Those responsibilities remain with the Standard PKI components. It also does not implement PKCS#12/PFX import; the current certificate DER Base64 plus CrypXury ECDSA private-key text bridge is intentionally temporary.
+  </description>
+  <description>
+    The output bytes are serialized TLS Handshake messages only. They are not TLS Records and are not encrypted by this component. Record protection, Alert generation, Server Finished, Client Finished, and application traffic secrets are intentionally outside this phase.
+  </description>
+</documentation>

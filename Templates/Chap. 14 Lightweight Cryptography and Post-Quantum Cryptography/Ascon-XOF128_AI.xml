@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+
+<!-- File name: Ascon-XOF128_AI.xml -->
+<!-- Last edited: 2026.08.28 -->
+
+<!-- English section -->
+<title lang="en">ASCON XOF128 AI</title>
+
+<summary lang="en">
+Extendable-Output Function using the <i>ASCON XOF128</i> algorithm
+with AI-assisted explanation and interactive follow-up learning.
+</summary>
+
+<description lang="en">
+ASCON XOF128 is a lightweight extendable-output function (XOF) that can
+produce an output of variable length. This template extends the original
+ASCON XOF128 learning workflow with AI-assisted explanation.
+
+Students can execute the ASCON XOF128 workflow, observe the input,
+parameters, and generated output, and receive an AI-generated explanation
+of the current execution.
+
+The AI learning functions include:
+<ul>
+    <li><b>Explanation of the current ASCON XOF128 execution</b></li>
+    <li>Analysis based on the input, parameters, output, and execution result</li>
+    <li>Interactive follow-up questions for further clarification</li>
+    <li>Up to three follow-up questions during one learning session</li>
+</ul>
+
+The template also demonstrates:
+<ul>
+    <li>Message input</li>
+    <li>Variable output length</li>
+    <li>Hash output in hexadecimal format</li>
+    <li>AI-assisted cryptographic learning</li>
+</ul>
+</description>
+
+<!-- Icon used by CrypTool -->
+<icon file="Ascon-XOF128_AI.png"/>
+
+<!-- Plugins used by this template -->
+<relevantPlugins>
+    <plugin name="ASCON_XOF128"/>
+    <plugin name="AI_try"/>
+    <plugin name="AI_follow"/>
+</relevantPlugins>
+
+</sample>

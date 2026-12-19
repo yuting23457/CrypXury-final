@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <title lang="en">RSA Signature</title>
+  <summary lang="en">Usage of the <i>RSA Signature</i> </summary>
+  <description lang="en">RSA Signature is a signature algorithm used to ensure data integrity and source authenticity.</description>
+  <keywords>RSA, Signature, SHA</keywords>
+  <replacements lang="en">
+    <replacement key="$message$" value="Message" />
+	<replacement key="$messagerecv$" value="Message Received" />
+    <replacement key="$rsasign$" value="RSA Signature" />
+    <replacement key="$rsaverify$" value="RSA Verification" />
+    <replacement key="$verify$" value="Hash==Hash'?" />
+    <replacement key="$msg$" value="The quick brown fox jumps over the lazy dog." />
+	<replacement key="$msgrecv$" value="The quick brown fox jumps over the lazy dog." />
+    <replacement key="$memo$" value="{\b RSA Signature Template Usage Guide}\line {\b Prerequisites: }RSA Key Pair: Public and private keys. Message: Text data or file to be signed.\line
+ {\b Steps:  }\line 1. Generate RSA Key Pair: Use an RSA key generation tool if you don't have keys.\line 2. Sign the Message: Hash the message. Encrypt the hash with the RSA private key to create the signature.\line
+ 3. Transmit: Send the signature and the original message.\line 4. Verify the Signature: Hash the received message. Decrypt the signature using the RSA public key to get the original hash. Compare the two hashes. If they match, the signature is verified, and the message is intact." />
+  </replacements>
+  <icon file="RSA Signature.png" />
+  <relevantPlugins>
+    <plugin name="SHA" />
+    <plugin name="RSASignature" />
+  </relevantPlugins>
+</sample>

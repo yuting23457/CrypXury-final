@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Creates a CrypXury teaching revocation request for a certificate.
+  </summary>
+  <description>
+    This component parses a CrypXury certificate, extracts the certificate identity information, and creates a textual revocation request. The request can be connected to PKICRL. A certificate is not revoked merely because it is connected to the CRL component.
+  </description>
+</documentation>

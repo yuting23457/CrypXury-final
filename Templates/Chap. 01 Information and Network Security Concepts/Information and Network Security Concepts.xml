@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: Information and Network Security Concepts.xml-->
+  <!--Last edited: 2024.11.27-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Information and Network Security Concepts</title>
+  <summary lang="en">Introduction of the <i>Information and Network Security Concepts</i></summary>
+  <description lang="en">The slide of Information and Network Security Concepts.</description>
+  <keywords>Finite Fields</keywords>
+  <replacements lang="en">
+    <replacement key="$i$" value="Information and Network Security Concepts" label="Information and Network Security Concepts" toolTip="slide of Information and Network Security Concepts"/>
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Information and Network Security Concepts.png" />
+  <relevantPlugins>
+    <plugin name="Information and Network Security Concepts" />
+  </relevantPlugins>
+</sample>

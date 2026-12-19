@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <title>PKI CRL Export</title>
+  <summary>Exports a CrypXury teaching certificate revocation list to a .cxcrl file.</summary>
+  <description>
+    This component stores the CRL List output of PKICRL as a CrypXury teaching CRL snapshot.
+    It does not create a standard X.509 CRL.
+  </description>
+</documentation>

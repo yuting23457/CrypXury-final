@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: DiffieHellmanKeyExchange.xml-->
+  <!--Last edited: 2024.09.25-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Diffie-Hellman Key Exchange</title>
+  <summary lang="en">Usage of the <i>Diffie-Hellman Key Exchange</i></summary>
+  <description lang="en">The Diffie-Hellman Key Exchange template offers a template let user know the process of Diffie-Hellman Key Exchange.</description>
+  <keywords>DH, Diffie-Hellman Key Exchange</keywords>
+  <replacements lang="en">
+    <replacement key="$Plaintext$" value="Plaintext" />
+    <replacement key="$Ciphertext$" value="Ciphertext" />
+    <replacement key="$IV$" value="Initialization Vector(IV)" />
+    <replacement key="$p$" value="Prime(p)" />
+    <replacement key="$g$" value="Generator(g)" />
+    <replacement key="$q$" value="Alice's secret(q)" />
+    <replacement key="$r$" value="Bob's secret(r)" />
+    <replacement key="$SSA$" value="Shared secret (calculated by Alice)" />
+    <replacement key="$SSB$" value="Shared secret (calculated by Bpb)" />
+    <replacement key="$Sa$" value="Alice's shared secret" />
+    <replacement key="$Sb$" value="Bob's shared secret" />
+    <replacement key="$Ka$" value="Alice's key" />
+    <replacement key="$Kb$" value="Bob's key" />
+    <replacement key="$memo$" value="" />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Diffie-Hellman Key Exchange.png" />
+  <relevantPlugins>
+    <plugin name="Diffie-Hellman Key Exchange" />
+  </relevantPlugins>
+</sample>

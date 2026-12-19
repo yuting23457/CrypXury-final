@@ -1,0 +1,34 @@
+﻿<sample>
+    <!--  File: ML-KEM.xml  -->
+    <!--  Last edited: 2025.12.01  -->
+
+    <title lang="en">ML-KEM</title>
+
+    <summary lang="en">
+        Implementation of the ML-KEM post-quantum key encapsulation mechanism.
+    </summary>
+
+    <description lang="en">
+        ML-KEM (Module Lattice Key Encapsulation Mechanism) is a post-quantum
+        cryptographic algorithm standardized as part of the NIST PQC process.
+        <newline/><newline/>
+
+        This plugin allows you to:
+        <ul>
+            <li>Generate ML-KEM key pairs</li>
+            <li>Encapsulate a shared secret</li>
+            <li>Decapsulate a shared secret</li>
+            <li>Experiment with ML-KEM parameter sets (512, 768, 1024)</li>
+        </ul>
+    </description>
+
+    <icon file="ML-KEM.png"/>
+
+    <keywords>
+        post-quantum, pqc, kem, lattice, ml-kem, key exchange, encapsulation, decapsulation
+    </keywords>
+
+    <relevantPlugins>
+        <plugin name="ML_KEM"/>
+    </relevantPlugins>
+</sample>

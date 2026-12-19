@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: Finite Fields.xml-->
+  <!--Last edited: 2024.11.27-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Finite Fields</title>
+  <summary lang="en">Introduction of the <i>Finite Fields</i></summary>
+  <description lang="en">The slide of Finite Fields.</description>
+  <keywords>Finite Fields</keywords>
+  <replacements lang="en">
+    <replacement key="$f$" value="Finite Fields" label="finite fields" toolTip="slide of finite fields"/>
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Finite Fields.png" />
+  <relevantPlugins>
+    <plugin name="Finite Fields" />
+  </relevantPlugins>
+</sample>

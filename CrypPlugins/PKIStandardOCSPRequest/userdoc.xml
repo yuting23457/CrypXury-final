@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <language culture="en">
+    <title>PKI Standard OCSP Request</title>
+    <summary>
+      Creates a standard ASN.1 DER encoded OCSP request for an X.509 certificate.
+    </summary>
+    <description>
+      This component builds the OCSP CertificateID from a leaf certificate and its issuer CA certificate.
+      It can use a provided responder URL or read the first OCSP URL from the leaf certificate AIA extension.
+      It only creates request bytes and does not contact any responder.
+    </description>
+  </language>
+</documentation>

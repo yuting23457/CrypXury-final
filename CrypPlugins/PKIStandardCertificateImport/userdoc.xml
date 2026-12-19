@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Imports a real standard X.509 certificate from DER, CER, PEM, or CRT files.
+  </summary>
+  <description>
+    The component reads a standard certificate file, validates it with X509Certificate2, and outputs the certificate as canonical DER Base64 plus human-readable X.509 metadata. It does not import private keys or PKCS#12/PFX files.
+  </description>
+</documentation>

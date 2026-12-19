@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: CRT.xml-->
+  <!--Last edited: 2024.07.04-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">CRT</title>
+  <summary lang="en">Usage of the <i>CRT</i> calculation</summary>
+  <description lang="en">The CRT template offers a Chinese Reminders Theorem template, use it to calculate the origin number.</description>
+  <keywords>CRT, Chinese Remainders Theorem, module, remainder</keywords>
+  <replacements lang="en">
+    <replacement key="$m$" value="Modules(p)" label="Moduli" toolTip="List of pairwise coprime moduli"/>
+    <replacement key="$r$" value="Remainders(a)" label="Remainders" toolTip="List of remainders for the given moduli"/>
+    <replacement key="$name$" value="CRT(Chinese Remainders Theorem)" label="Calculate" toolTip="Compute the result using the Chinese Remainder Theorem"/>
+    <replacement key="$n$" value="Number" label="Result" toolTip="The smallest non-negative solution to the system of congruences"/>
+    <replacement key="$memo$" value="Chinese Remainder Theorem (CRT) is a theorem in number theory that solves a specific set of congruence equations. Specifically, CRT is used to find an integer that satisfies specific remainder conditions under a set of given pairwise coprime moduli. The applications of this theorem are extensive, including cryptographic algorithms in computer science, coding theory, and solving practical scheduling problems.\n CRT plays a crucial role in various practical applications. For example, in cryptographic algorithms, CRT is used in the RSA encryption and decryption process to enhance efficiency and security. Additionally, CRT is applied in distributed computing and error detection and correction, such as Reed-Solomon coding. In everyday life, CRT is used to solve scheduling and resource allocation problems, such as resolving time conflicts for multiple periodic events." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="CRT.png" />
+  <relevantPlugins>
+    <plugin name="CRT" />
+  </relevantPlugins>
+</sample>

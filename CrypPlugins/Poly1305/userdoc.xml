@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+	<language culture="en" />
+	<introduction lang="en">
+		In cryptography, Poly1305 is a cryptographic message authentication code (MAC) that is designed for high-speed performance and strong security. It is based on a 256-bit secret key and ensures the integrity and authenticity of a message.
+		<newline /><newline />
+		Poly1305 operates by taking a message and a secret key, and applying a polynomial hash function to produce a MAC. The resulting MAC can be verified by the receiver to check whether the message has been altered.
+		<newline /><newline />
+		Poly1305 is widely used in cryptographic protocols like **ChaCha20-Poly1305**, where it provides authentication for encrypted data, and is recognized for its efficiency and security.
+	</introduction>
+	<usage lang="en">
+		In this component, the Poly1305 MAC is calculated based on an input message and a secret key.
+		<newline /><newline />
+		To use the component, provide the message data to be authenticated at the input "Message", and the secret key at the "Key" input. The key must be a 256-bit value.
+		<newline /><newline />
+		After calculating the MAC, the result will be available at the output as a byte array. The length of the MAC will always be 16 bytes.
+	</usage>
+	<presentation lang="en"></presentation>
+	<references>
+		<linkReference id="wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Poly1305" lang="en" />
+			<caption lang="en">Poly1305 (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="crypto">
+			<link url="https://crypto.stackexchange.com/questions/48221/what-is-poly1305-and-why-is-it-used-in-chacha20-poly1305" lang="en" />
+			<caption lang="en">Poly1305 and its use in ChaCha20-Poly1305 (Crypto Stack Exchange)</caption>
+		</linkReference>
+	</references>
+</documentation>

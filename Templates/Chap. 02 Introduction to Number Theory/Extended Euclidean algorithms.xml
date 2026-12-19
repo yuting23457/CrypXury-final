@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: Extended Euclidean Algorithms.xml-->
+  <!--Last edited: 2024.08.01-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Extended Euclidean Algorithms</title>
+  <summary lang="en">Usage of the <i>EEA</i> calculation</summary>
+  <description lang="en">The EEA template offers a Extended Euclidean Algorithms template, use it to calculate gcd(a,b), x and y.</description>
+  <keywords>Extended Euclidean Algorithms template, EEA</keywords>
+  <replacements lang="en">
+    <replacement key="$input1$" value="a" label="a" toolTip="Number of base value"/>
+    <replacement key="$input2$" value="b" label="b" toolTip="Number of exponent"/>
+    <replacement key="$name$" value="Extended Euclidean Algorithm (EEA)" toolTip="Compute the result using the Extended Euclidean Algorithm"/>
+    <replacement key="$output$" value="M" label="Result" toolTip="The output of gcd(a,b), x and y"/>
+    <replacement key="$memo$" value="The Extended Euclidean Algorithm (EEA) is a fundamental tool in number theory and cryptography. It efficiently computes the greatest common divisor (GCD) of two integers, alongside coefficients that express the GCD as a linear combination of the inputs. EEA is crucial for tasks such as modular inverses in RSA encryption, generating digital signatures, and solving linear Diophantine equations. Its applications extend to cryptographic systems and number-theoretic problems, making it indispensable for secure communications and complex mathematical computations." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Extended Euclidean Algorithms.png" />
+  <relevantPlugins>
+    <plugin name="Extended Euclidean Algorithms" />
+  </relevantPlugins>
+</sample>

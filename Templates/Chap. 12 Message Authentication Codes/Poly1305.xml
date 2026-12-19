@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--File name: CMAC.xml-->
+	<!--Last edited: 2024.09.08-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--Language 'en' starts here:-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<title lang="en">Poly1305</title>
+	<summary lang="en">
+		Usage of the <i>Poly1305</i> algorithm for message authentication.
+	</summary>
+	<description lang="en">
+		This template demonstrates the usage of the <i>Poly1305</i> (Message Authentication Code) algorithm for ensuring the integrity and authenticity of messages.
+	</description>
+	<keywords>Poly1305, Message Authentication Code, Data Integrity, Encryption</keywords>
+	<replacements lang="en">
+		<replacement key="$Message$" value="Message" />
+		<replacement key="$K$" value="Key" />
+		<replacement key="$msg$" value="On being introduced to somebody, a British person often shakes hands." />
+		<replacement key="$k$" value="3E 17 BA 96 AE 04 CD 3B 99 86 9E 56 F0 AD BF 3A 6F B7 4D 25 55 17 5D CC 6E 8B 09 14 57 9A B0 36" />
+		<replacement key="$Poly1305$" value="Poly1305 Value" />
+	</replacements>
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<!--The general section starts here:-->
+	<!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+	<icon file="Poly1305.png" />
+	<relevantPlugins>
+		<plugin name="Poly1305" />
+	</relevantPlugins>
+</sample>

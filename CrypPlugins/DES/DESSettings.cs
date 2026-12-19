@@ -1,0 +1,107 @@
+﻿using CrypTool.PluginBase;
+using CrypTool.PluginBase.Miscellaneous;
+using System.ComponentModel;
+
+namespace CrypTool.Plugins.Cryptography.Encryption
+{
+    public class DESSettings : ISettings
+    {
+        private bool tripleDES = false;
+
+        private int action = 0; // 0=encrypt, 1=decrypt
+        private int mode = 0; // 0="ECB", 1="CBC", 2="CFB", 3="OFB"
+        private int padding = 1; // 0="None", 1="Zeros"=default, 2="PKCS7" , 3="ANSIX923", 4="ISO10126", 5=1-0-Padding
+
+        public BlockCipherHelper.PaddingType[] padmap = new BlockCipherHelper.PaddingType[6] {
+            BlockCipherHelper.PaddingType.None, BlockCipherHelper.PaddingType.Zeros, BlockCipherHelper.PaddingType.PKCS7,
+            BlockCipherHelper.PaddingType.ANSIX923, BlockCipherHelper.PaddingType.ISO10126, BlockCipherHelper.PaddingType.OneZeros
+        };
+
+#pragma warning disable CS0618 // 類型或成員已經過時
+        [ContextMenu("ActionCaption", "ActionTooltip", 1, ContextMenuControlType.ComboBox, new int[] { 1, 2 }, "ActionList1", "ActionList2")]
+#pragma warning restore CS0618 // 類型或成員已經過時
+        [TaskPane("ActionCaption", "ActionTooltip", null, 1, false, ControlType.ComboBox, new string[] { "ActionList1", "ActionList2" })]
+        public int Action
+        {
+            get => action;
+            set
+            {
+                if (value != action)
+                {
+                    action = value;
+                    OnPropertyChanged("Action");
+                }
+            }
+        }
+
+#pragma warning disable CS0618 // 類型或成員已經過時
+        [ContextMenu("ModeCaption", "ModeTooltip", 2, ContextMenuControlType.ComboBox, null, new string[] { "ModeList1", "ModeList2", "ModeList3", "ModeList4" })]
+#pragma warning restore CS0618 // 類型或成員已經過時
+        [TaskPane("ModeTPCaption", "ModeTPTooltip", null, 2, false, ControlType.ComboBox, new string[] { "ModeList1", "ModeList2", "ModeList3", "ModeList4" })]
+        public int Mode
+        {
+            get => mode;
+            set
+            {
+                if (value != mode)
+                {
+                    mode = value;
+                    OnPropertyChanged("Mode");
+                }
+            }
+        }
+
+#pragma warning disable CS0618 // 類型或成員已經過時
+        [ContextMenu("PaddingCaption", "PaddingTooltip", 3, ContextMenuControlType.ComboBox, null, "PaddingList1", "PaddingList2", "PaddingList3", "PaddingList4", "PaddingList5", "PaddingList6")]
+#pragma warning restore CS0618 // 類型或成員已經過時
+        [TaskPane("PaddingTPCaption", "PaddingTPTooltip", null, 3, false, ControlType.ComboBox, new string[] { "PaddingList1", "PaddingList2", "PaddingList3", "PaddingList4", "PaddingList5", "PaddingList6" })]
+        public int Padding
+        {
+            get => padding;
+            set
+            {
+                if (value != padding)
+                {
+                    padding = value;
+                    OnPropertyChanged("Padding");
+                }
+            }
+        }
+
+#pragma warning disable CS0618 // 類型或成員已經過時
+        [ContextMenu("TripleDESCaption", "TripleDESTooltip", 3, ContextMenuControlType.CheckBox, null)]
+#pragma warning restore CS0618 // 類型或成員已經過時
+        [TaskPane("TripleDESCaption", "TripleDESTooltip", null, 3, false, ControlType.CheckBox, null)]
+        public bool TripleDES
+        {
+            get => tripleDES;
+            set
+            {
+                if (value != tripleDES)
+                {
+                    tripleDES = value;
+                    OnPropertyChanged("TripleDES");
+                }
+            }
+        }
+
+        #region INotifyPropertyChanged Members
+
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        public void Initialize()
+        {
+
+        }
+
+        protected void OnPropertyChanged(string name)
+        {
+            if (PropertyChanged != null)
+            {
+                PropertyChanged(this, new PropertyChangedEventArgs(name));
+            }
+        }
+
+        #endregion
+
+    }
+}

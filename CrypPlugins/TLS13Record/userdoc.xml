@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<!-- You can edit this file manually or with the Util/CrypDocumentationEditor -->
+<documentation>
+  <language culture="en"/>
+  <language culture="zh-TW"/>
+
+  <introduction lang="en">
+    TLS 1.3 Standard Record encrypts or decrypts TLS 1.3 Application Data and Alert records with AES-GCM. It resolves the negotiated cipher suite from the canonical Handshake transcript, an imported negotiated cipher-suite code, or both, and does not expose an independent cipher-suite setting.
+  </introduction>
+
+  <introduction lang="zh-TW">
+    TLS 1.3 標準紀錄元件使用 AES-GCM 加密或解密 TLS 1.3 應用資料與警示紀錄。元件會從標準交握逐位元組資料或匯入的密碼套件代碼判定已協商的密碼套件，不另提供獨立的密碼套件設定。
+  </introduction>
+
+  <usage lang="en">
+    Select Encrypt to convert Input Bytes into TLSInnerPlaintext containing content, an authenticated inner content type, and optional zero padding. Inner Content Type (Encrypt) selects application_data (0x17) or alert (0x15). The encrypted TLSCiphertext outer type remains application_data (0x17). The component constructs the five-byte TLSCiphertext header, uses it as AES-GCM additional authenticated data, derives the per-record nonce by XORing the application IV with the padded sequence number, and outputs the complete header, ciphertext, and 16-byte authentication tag.
+
+    Select Decrypt to process one complete TLSCiphertext record. The outer content type must be application_data and legacy_record_version must be 0x0303. No plaintext is published until AES-GCM authentication succeeds. After authentication, zero padding is removed and the actual inner type is recovered from TLSInnerPlaintext. Record Content Bytes contains authenticated application data or Alert bytes. Application Data Bytes is populated only for application_data and is empty for Alert records. The Encrypt inner-type setting is not used as an expectation during Decrypt.
+
+    Connect the Client Application Key/IV and Server Application Key/IV from TLS13SessionImport. Direction selects the sender's write key independently of Action: Client -&gt; Server uses the client application write key and IV, while Server -&gt; Client uses the server application write key and IV. A server decrypting Client -&gt; Server traffic therefore still uses the client key and IV.
+
+    Supply the negotiated suite either with Handshake Transcript Through Server Finished from TLS13ServerFinished or with Negotiated Cipher Suite Code from TLS13SessionImport. If both are connected, they must identify the same suite. The component supports TLS_AES_128_GCM_SHA256 and TLS_AES_256_GCM_SHA384, validates the selected key length, and identifies the negotiated AEAD as AES-128-GCM or AES-256-GCM in Record Summary. One component instance represents one Action, traffic Direction, and key epoch. Its sequence number starts at zero for each workflow execution and advances only after a successful operation. After the first successful record, changing Action, Direction, or the selected key/IV requires stopping and restarting the workspace to begin a new record epoch.
+
+    A successful authenticated decryption reports Authentication result: PASS. If AES-GCM authentication fails, the summary reports Authentication result: FAIL, Authentication Verified is false, and no unauthenticated plaintext is published.
+
+    Alert protocol bytes can be built or parsed with TLS13Alert; TLS13Record only protects and recovers their content type. TLS13Record never generates an Alert automatically after authentication failure. This version does not protect Handshake messages and does not implement KeyUpdate, PSK, 0-RTT, session resumption, or TLS 1.2.
+  </usage>
+
+  <usage lang="zh-TW">
+    選擇 Encrypt 時，Input Bytes 會轉換成 TLSInnerPlaintext，其內容依序為內容、通過驗證的內部內容型別及可選的零值填充。Inner Content Type (Encrypt) 可選擇 application_data (0x17) 或 alert (0x15)；加密後 TLSCiphertext 的外部型別仍為 application_data (0x17)。元件會建立五位元組 TLSCiphertext 標頭，將該標頭作為 AES-GCM 的附加驗證資料，以應用資料 IV 與補齊後的序號進行 XOR 產生每筆紀錄的 nonce，最後輸出完整標頭、密文及 16 位元組驗證標籤。
+
+    選擇 Decrypt 時，輸入必須是一筆完整 TLSCiphertext 紀錄。外部內容型別必須為 application_data，legacy_record_version 必須為 0x0303。AES-GCM 驗證成功前不會發布任何明文；驗證成功後才移除零值填充，並從 TLSInnerPlaintext 取得實際內部型別。Record Content Bytes 會輸出通過驗證的應用資料或 Alert 位元組；Application Data Bytes 只會在 application_data 紀錄中有內容，Alert 紀錄則為空。Decrypt 不會把 Encrypt 的內部型別設定當成預期值。
+
+    請連接 TLS13SessionImport 的 Client Application Key/IV 與 Server Application Key/IV。Direction 依傳送者方向選擇寫入金鑰，且與 Action 無關：Client -&gt; Server 使用用戶端應用資料寫入金鑰與 IV；Server -&gt; Client 使用伺服器應用資料寫入金鑰與 IV。因此，伺服器解密 Client -&gt; Server 流量時，仍須使用用戶端金鑰與 IV。
+
+    已協商的密碼套件可由 TLS13ServerFinished 的 Handshake Transcript Through Server Finished，或 TLS13SessionImport 的 Negotiated Cipher Suite Code 提供。若兩者皆連接，必須表示相同的密碼套件。元件支援 TLS_AES_128_GCM_SHA256 與 TLS_AES_256_GCM_SHA384，會驗證所選金鑰長度，並在 Record Summary 中將已協商的 AEAD 明確顯示為 AES-128-GCM 或 AES-256-GCM。一個元件實例只代表一個 Action、傳輸 Direction 與金鑰時期；每次工作流程執行時序號從零開始，且只在操作成功後遞增。第一筆紀錄成功後，若要變更 Action、Direction 或所選金鑰/IV，必須停止並重新啟動工作區，以開始新的紀錄時期。
+
+    驗證成功的解密會顯示 Authentication result: PASS。若 AES-GCM 驗證失敗，摘要會顯示 Authentication result: FAIL，Authentication Verified 為 false，且不會發布任何未通過驗證的明文。
+
+    Alert 協定位元組可由 TLS13Alert 建立或解析；TLS13Record 只負責保護並還原其內容型別。驗證失敗時，TLS13Record 不會自動產生 Alert。此版本不保護交握訊息，亦不實作 KeyUpdate、PSK、0-RTT、工作階段恢復或 TLS 1.2。
+  </usage>
+
+  <presentation lang="en">
+    This component has no dedicated visual presentation. Use Record Summary for an educational view of public record fields, lengths, nonce, authentication tag, sequence number, and authentication result. Secret keys and IVs are not included in the summary.
+  </presentation>
+
+  <presentation lang="zh-TW">
+    本元件沒有獨立視覺化介面。可使用 Record Summary 檢視公開的紀錄欄位、長度、nonce、驗證標籤、序號及驗證結果；摘要不會顯示秘密金鑰或 IV。
+  </presentation>
+</documentation>

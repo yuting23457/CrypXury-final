@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: DSA.xml-->
+  <!--Last edited: 2024.08.01-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">DSA</title>
+  <summary lang="en">Usage of the <i>DSA</i> </summary>
+  <description lang="en">The DSA template offers a Digital Signature Algorithm template, use it to sign and verify the message and signature.</description>
+  <keywords>DSA, Digital Signature Algorithm, signature, verify</keywords>
+  <replacements lang="en">
+    <replacement key="$p$" value="Prime (p)" label="primeP" toolTip="prime p"/>
+    <replacement key="$q$" value="Prime (q)" label="primeQ" toolTip="prime q"/>
+    <replacement key="$g$" value="Generator (g)" label="generator" toolTip="generator g"/>
+    <replacement key="$pg$" value="DSA Parameter Generator" label="parameter" toolTip="generate the parameter of DSA." />
+    <replacement key="$kg$" value="DSA Key Generator" label="key" toolTip="generate the public key and private key of DSA." />
+    <replacement key="$x$" value="Private Key (x)" label="private key" toolTip="private key x" />
+    <replacement key="$y$" value="Public Key (y)" label="public key" toolTip="public key y" />
+    <replacement key="$m$" value="Message (M)" label="message" toolTip="message (plaintext)" />
+    <replacement key="$sign$" value="DSA Sign" label="sign" toolTip="sign the message to generate the signature." />
+    <replacement key="$verify$" value="DSA Verify" label="verify" toolTip="verify the message and the signature." />
+    <replacement key="$signature$" value="Signature (r,s)" label="signature" toolTip="signature r,s" />
+    <replacement key="$result$" value="Verification Result" label="result" toolTip="verify result (boolean)" />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="DSA.png" />
+  <relevantPlugins>
+    <plugin name="DSA" />
+    <plugin name="DSA Key Generator" />
+    <plugin name="DSA Parameter Generator" />
+  </relevantPlugins>
+</sample>

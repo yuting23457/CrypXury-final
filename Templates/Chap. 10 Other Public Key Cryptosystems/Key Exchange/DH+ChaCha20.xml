@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: DH+ChaCha20.xml-->
+  <!--Last edited: 2024.11.03-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">DH+ChaCha20</title>
+  <summary lang="en">Usage of the <i>DH+ChaCha20</i> cipher</summary>
+  <description lang="en">The DH+ChaCha20 template offers a robust encryption solution by integrating two widely-used cryptographic algorithms: Diffie-Hellman Key Exchange and ChaCha20. This template facilitates the encryption and decryption of sensitive data, ensuring confidentiality and integrity during data transmission. </description>
+  <keywords>DH, SHA-256, DH+ChaCha20</keywords>
+  <replacements lang="en">
+    <replacement key="$Plaintext$" value="Plaintext" />
+    <replacement key="$Ciphertext$" value="Ciphertext" />
+    <replacement key="$IV$" value="Initialization Vector(IV)" />
+    <replacement key="$p$" value="Prime(p)" />
+    <replacement key="$g$" value="Generator(g)" />
+    <replacement key="$q$" value="Alice's secret(q)" />
+    <replacement key="$r$" value="Bob's secret(r)" />
+    <replacement key="$SSA$" value="Shared secret (calculated by Alice)" />
+    <replacement key="$SSB$" value="Shared secret (calculated by Bpb)" />
+    <replacement key="$Sa$" value="Alice's shared secret" />
+    <replacement key="$Sb$" value="Bob's shared secret" />
+    <replacement key="$Ka$" value="Alice's key" />
+    <replacement key="$Kb$" value="Bob's key" />
+    <replacement key="$memo$" value="NOTICE !!\nThe SHA component here must be SHA-256, since the key length of ChaCha20 is restricted to 128/256-bit key." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="DH+ChaCha20(withSHA).png" />
+  <relevantPlugins>
+    <plugin name="Diffie-Hellman Key Exchange" />
+    <plugin name="SHA" />
+    <plugin name="ChaCha" />
+  </relevantPlugins>
+</sample>

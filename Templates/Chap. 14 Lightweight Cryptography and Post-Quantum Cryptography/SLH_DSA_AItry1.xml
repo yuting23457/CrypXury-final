@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: SLH_DSA_AItry1.xml -->
+
+    <title lang="en">SLH-DSA AItry1</title>
+
+    <summary lang="en">
+        AI-assisted teaching template for the simulated SLH-DSA signing and verification workflow.
+    </summary>
+
+    <description lang="en">
+        This template demonstrates a simulated SLH-DSA signing and verification process
+        with an integrated AI teaching assistant.
+
+        <newline/><newline/>
+        The AI assistant receives the current template input, selected parameters,
+        signature output, and verification result, then generates an educational
+        explanation for students.
+
+        <newline/><newline/>
+        The template includes:
+        <ul>
+            <li>Message input</li>
+            <li>SLH-DSA key generation</li>
+            <li>SLH-DSA signing</li>
+            <li>Signature verification</li>
+            <li>AI-based explanation of the current execution</li>
+        </ul>
+    </description>
+
+    <icon file="SLH_DSA_AItry1.png"/>
+
+    <keywords>slh-dsa, ai, ai assistant, post-quantum, digital signature, education</keywords>
+
+    <relevantPlugins>
+        <plugin name="SLH_sign"/>
+        <plugin name="SLH_key_generator"/>
+        <plugin name="SLH_verify"/>
+        <plugin name="AI_try"/>
+    </relevantPlugins>
+</sample>

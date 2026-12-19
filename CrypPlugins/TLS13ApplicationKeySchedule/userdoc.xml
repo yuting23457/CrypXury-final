@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <title>TLS 1.3 Standard Application Key Schedule</title>
+  <summary>
+    Continues the TLS 1.3 key schedule at the Server Finished checkpoint.
+  </summary>
+  <description>
+    This component consumes the Handshake Secret from TLS13KeySchedule and the
+    transcript through Server Finished from TLS13ServerFinished. It verifies
+    that the supplied transcript hash matches the exact serialized Handshake
+    transcript before deriving application key schedule values.
+  </description>
+  <description>
+    The component derives the second Derived Secret, Master Secret,
+    client_application_traffic_secret_0, server_application_traffic_secret_0,
+    exporter_master_secret, and AES-GCM application write keys and IVs for
+    both directions. TLS_AES_128_GCM_SHA256 produces 32-byte secrets and
+    16-byte keys; TLS_AES_256_GCM_SHA384 produces 48-byte secrets and 32-byte
+    keys. Both use 12-byte IVs. The application keys and IVs are provisional future Record
+    Protocol integration outputs.
+  </description>
+  <description>
+    The Master Secret itself does not mathematically depend on Server Finished.
+    It is generated in this component because CrypXury separates the handshake
+    key schedule from the post-server-Finished application key schedule for
+    educational clarity. The application traffic secrets and exporter master
+    secret use the transcript through Server Finished.
+  </description>
+  <description>
+    This component does not derive the resumption_master_secret because RFC
+    8446 requires the transcript through Client Finished for that value. It also
+    does not construct Client Finished, perform Record encryption, create AEAD
+    ciphertext, manage sequence numbers, generate nonces, implement Alert
+    Protocol messages, or establish a network connection.
+  </description>
+</documentation>

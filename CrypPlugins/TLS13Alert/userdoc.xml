@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<documentation>
+  <language culture="en"/>
+  <language culture="zh-TW"/>
+
+  <introduction lang="en">
+    TLS 1.3 Standard Alert builds or parses the two-byte TLS Alert protocol payload. Alert is a TLS protocol message, not application data. This component performs no Record encryption and has no access to traffic keys, IVs, cipher suites, nonces, or AES-GCM.
+  </introduction>
+
+  <introduction lang="zh-TW">
+    TLS 1.3 標準警示元件可建立或解析兩位元組的 TLS Alert 協定內容。Alert 是 TLS 協定訊息，而不是應用資料。本元件不執行 Record 加密，也不會存取流量金鑰、IV、密碼套件、nonce 或 AES-GCM。
+  </introduction>
+
+  <usage lang="en">
+    Select Build and an Alert Description to create the canonical payload [AlertLevel][AlertDescription]. AlertLevel is intentionally not configurable: close_notify and user_canceled use warning (1), while supported error descriptions use fatal (2). In TLS 1.3, effective severity is determined by AlertDescription semantics rather than by trusting the legacy level byte.
+
+    Select Parse and connect exactly two bytes to Input Alert Bytes. Known errors are reported as fatal even when their received level byte is warning. Unknown descriptions are preserved as Unknown(code) and treated as fatal/error.
+
+    To protect an Alert after the handshake, connect Alert Bytes to TLS13Record Encrypt and select Inner Content Type (Encrypt) = Alert. The TLSInnerPlaintext inner type is alert (0x15), while the encrypted TLSCiphertext outer type remains application_data (0x17). Record Direction selects the sender's traffic key. This educational component does not close transport connections, erase connection state, or automatically respond to errors.
+  </usage>
+
+  <usage lang="zh-TW">
+    選擇 Build 並指定 Alert Description，即可建立標準內容 [AlertLevel][AlertDescription]。AlertLevel 不提供獨立設定：close_notify 與 user_canceled 使用 warning (1)，其他支援的錯誤警示使用 fatal (2)。在 TLS 1.3 中，實際嚴重性由 AlertDescription 的語意決定，而不是信任舊式 level 位元組。
+
+    選擇 Parse 時，請將恰好兩個位元組連接至 Input Alert Bytes。即使收到的 level 為 warning，已知錯誤仍會被判定為 fatal。未知描述會保留為 Unknown(code)，並視為 fatal/error。
+
+    若要在交握後保護 Alert，請將 Alert Bytes 連接至 TLS13Record Encrypt，並將 Inner Content Type (Encrypt) 設為 Alert。TLSInnerPlaintext 的內部型別為 alert (0x15)，但加密後 TLSCiphertext 的外部型別仍是 application_data (0x17)。Record Direction 會選擇傳送者的流量金鑰。本教學元件不會關閉傳輸連線、清除連線狀態，亦不會自動回應錯誤。
+  </usage>
+
+  <presentation lang="en">
+    This component has no dedicated presentation. Use Alert Summary to inspect the wire level, description, closure classification, and effective TLS 1.3 severity.
+  </presentation>
+
+  <presentation lang="zh-TW">
+    本元件沒有獨立視覺化介面。可使用 Alert Summary 檢視線上 level、描述、關閉警示分類及 TLS 1.3 的實際嚴重性。
+  </presentation>
+</documentation>

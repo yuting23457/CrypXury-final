@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+	<language culture="en"/>
+
+	<introduction lang="en">
+		The ECDSA Key Generator plugin generates an Elliptic Curve Digital Signature Algorithm (ECDSA) key pair based on specified curve parameters and a generator point. This component is useful for cryptographic applications requiring ECDSA for secure data signing and verification.
+	</introduction>
+
+	<usage lang="en">
+		To use the ECDSA Key Generator:
+		<newline />
+		<bullet>Set the curve parameters p, a, and b as a single comma-separated input in hexadecimal format for the "Curve Parameters p, a, b" field.</bullet>
+		<bullet>Provide the Generator G as a string of its x and y coordinates, formatted as "(x,y)" in hexadecimal.</bullet>
+		<bullet>Specify the order n of the curve as a BigInteger in the "Order n" field.</bullet>
+		<newline /><newline />
+		Upon execution, the component generates a public-private key pair:
+		<bullet>The Public Key Q is output as a string in the format "(Qx, Qy)" in hexadecimal.</bullet>
+		<bullet>The Private Key d is output as a decimal string.</bullet>
+		<newline /><newline />
+		Note: Ensure that all input parameters adhere to the specified curve, such as secp256k1 or other compatible curves. The generated key pair will only be valid within the given domain parameters.
+	</usage>
+
+	<presentation lang="en">
+		The ECDSA Key Generator component does not have a visual presentation.
+	</presentation>
+
+	<references>
+		<linkReference id="ecdsa-wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm" lang="en"/>
+			<caption lang="en">Elliptic Curve Digital Signature Algorithm (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="nist-ecdsa">
+			<link url="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-4.pdf" lang="en"/>
+			<caption lang="en">NIST: Digital Signature Standard (DSS) - FIPS 186-4</caption>
+		</linkReference>
+	</references>
+</documentation>

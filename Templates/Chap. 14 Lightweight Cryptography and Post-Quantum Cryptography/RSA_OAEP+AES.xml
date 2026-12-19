@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: RSA_OAEP+AES.xml -->
+    <!-- Last edited: 2025.11.29 -->
+
+    <title lang="en">Hybrid RSA-OAEP + AES</title>
+
+    <summary lang="en">
+        Hybrid encryption using RSA-OAEP for key exchange and AES for data encryption.
+    </summary>
+
+    <description lang="en">
+        This plugin demonstrates a hybrid cryptosystem where:
+        <newline/>
+        <ul>
+            <li>AES encrypts the message</li>
+            <li>The AES key is encrypted using RSA-OAEP</li>
+        </ul>
+
+        Hybrid encryption combines the efficiency of symmetric encryption and
+        the security of asymmetric encryption.
+
+        <newline/><newline/>
+        The plugin allows:
+        <ul>
+            <li>Generating RSA keys</li>
+            <li>Generating AES keys</li>
+            <li>Hybrid encryption/decryption</li>
+        </ul>
+    </description>
+
+    <icon file="RSA_OAEP+AES.png"/>
+    <keywords>rsa, aes, hybrid, encryption, oaep, symmetric, asymmetric</keywords>
+
+    <relevantPlugins>
+        <plugin name="RSA_OAEP_AES"/>
+    </relevantPlugins>
+</sample>

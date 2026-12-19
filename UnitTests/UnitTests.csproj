@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F4CCBE43-F19E-49A1-982E-B66919F5D701}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UnitTests</RootNamespace>
+    <AssemblyName>UnitTests</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>..\CrypBuild\Release\UnitTests\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>..\CrypBuild\Debug\UnitTests\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>..\CrypBuild\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\CrypBuild\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.5.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="ISAPCommitmentScheme">
+      <HintPath>..\Lib\ISAPCommitmentScheme.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PresentationCore">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PresentationFramework">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xaml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="zxing">
+      <HintPath>..\Lib\zxing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AchterbahnTest.cs" />
+    <Compile Include="ADFGVXTest.cs" />
+    <Compile Include="TemplateAndPluginTests\EveryComponentHasATemplateTest.cs" />
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13Constants.cs">
+      <Link>TLSShared\TLS13Constants.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13CipherSuite.cs">
+      <Link>TLSShared\TLS13CipherSuite.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13Crypto.cs">
+      <Link>TLSShared\TLS13Crypto.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13HashAlgorithm.cs">
+      <Link>TLSShared\TLS13HashAlgorithm.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13Hkdf.cs">
+      <Link>TLSShared\TLS13Hkdf.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13NamedGroup.cs">
+      <Link>TLSShared\TLS13NamedGroup.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13SignatureScheme.cs">
+      <Link>TLSShared\TLS13SignatureScheme.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13Transcript.cs">
+      <Link>TLSShared\TLS13Transcript.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLSBinary.cs">
+      <Link>TLSShared\TLSBinary.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLSHandshakeEncoding.cs">
+      <Link>TLSShared\TLSHandshakeEncoding.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLSShared\TLS13SessionStateCodec.cs">
+      <Link>TLSShared\TLS13SessionStateCodec.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ClientHello\TLS13ClientHello.cs">
+      <Link>TLS13ClientHello\TLS13ClientHello.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ClientHello\TLS13ClientHelloBuilder.cs">
+      <Link>TLS13ClientHello\TLS13ClientHelloBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ClientHello\TLS13ClientHelloSettings.cs">
+      <Link>TLS13ClientHello\TLS13ClientHelloSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerHello\TLS13ServerHello.cs">
+      <Link>TLS13ServerHello\TLS13ServerHello.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerHello\TLS13ServerHelloBuilder.cs">
+      <Link>TLS13ServerHello\TLS13ServerHelloBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerHello\TLS13ServerHelloSettings.cs">
+      <Link>TLS13ServerHello\TLS13ServerHelloSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13KeySchedule\TLS13KeySchedule.cs">
+      <Link>TLS13KeySchedule\TLS13KeySchedule.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13KeySchedule\TLS13KeyScheduleBuilder.cs">
+      <Link>TLS13KeySchedule\TLS13KeyScheduleBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\PKIShared\CrypXuryKeyParser.cs">
+      <Link>PKIShared\CrypXuryKeyParser.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\PKIShared\X509CertificateBuilder.cs">
+      <Link>PKIShared\X509CertificateBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerAuthentication\TLS13ServerAuthentication.cs">
+      <Link>TLS13ServerAuthentication\TLS13ServerAuthentication.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerAuthentication\TLS13ServerAuthenticationBuilder.cs">
+      <Link>TLS13ServerAuthentication\TLS13ServerAuthenticationBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerAuthentication\TLS13ServerAuthenticationSettings.cs">
+      <Link>TLS13ServerAuthentication\TLS13ServerAuthenticationSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerFinished\TLS13ServerFinished.cs">
+      <Link>TLS13ServerFinished\TLS13ServerFinished.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ServerFinished\TLS13ServerFinishedBuilder.cs">
+      <Link>TLS13ServerFinished\TLS13ServerFinishedBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ApplicationKeySchedule\TLS13ApplicationKeySchedule.cs">
+      <Link>TLS13ApplicationKeySchedule\TLS13ApplicationKeySchedule.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ApplicationKeySchedule\TLS13ApplicationKeyScheduleBuilder.cs">
+      <Link>TLS13ApplicationKeySchedule\TLS13ApplicationKeyScheduleBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ClientFinished\TLS13ClientFinished.cs">
+      <Link>TLS13ClientFinished\TLS13ClientFinished.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13ClientFinished\TLS13ClientFinishedBuilder.cs">
+      <Link>TLS13ClientFinished\TLS13ClientFinishedBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Record\TLS13Record.cs">
+      <Link>TLS13Record\TLS13Record.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Record\TLS13RecordBuilder.cs">
+      <Link>TLS13Record\TLS13RecordBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Record\TLS13RecordSettings.cs">
+      <Link>TLS13Record\TLS13RecordSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Alert\TLS13Alert.cs">
+      <Link>TLS13Alert\TLS13Alert.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Alert\TLS13AlertBuilder.cs">
+      <Link>TLS13Alert\TLS13AlertBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13Alert\TLS13AlertSettings.cs">
+      <Link>TLS13Alert\TLS13AlertSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13SessionExport\TLS13SessionExport.cs">
+      <Link>TLS13SessionExport\TLS13SessionExport.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13SessionExport\TLS13SessionExportBuilder.cs">
+      <Link>TLS13SessionExport\TLS13SessionExportBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13SessionExport\TLS13SessionExportSettings.cs">
+      <Link>TLS13SessionExport\TLS13SessionExportSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13SessionImport\TLS13SessionImport.cs">
+      <Link>TLS13SessionImport\TLS13SessionImport.cs</Link>
+    </Compile>
+    <Compile Include="..\CrypPlugins\TLS13SessionImport\TLS13SessionImportSettings.cs">
+      <Link>TLS13SessionImport\TLS13SessionImportSettings.cs</Link>
+    </Compile>
+    <Compile Include="TLS13ClientHelloTest.cs" />
+    <Compile Include="TLS13ServerHelloTest.cs" />
+    <Compile Include="TLS13KeyScheduleTest.cs" />
+    <Compile Include="TLS13ServerAuthenticationTest.cs" />
+    <Compile Include="TLS13ServerFinishedTest.cs" />
+    <Compile Include="TLS13ApplicationKeyScheduleTest.cs" />
+    <Compile Include="TLS13ClientFinishedTest.cs" />
+    <Compile Include="TLS13RecordTest.cs" />
+    <Compile Include="TLS13AlertTest.cs" />
+    <Compile Include="TLS13SessionStateTest.cs" />
+    <Compile Include="TLS13ReadinessGuardTest.cs" />
+    <Compile Include="TLS13NamedGroupTest.cs" />
+    <Compile Include="TLSSharedFoundationTest.cs" />
+    <Compile Include="VICTest.cs" />
+    <Compile Include="SpeckTest.cs" />
+    <Compile Include="LAMBDA1Test.cs" />
+    <Compile Include="AESTest.cs" />
+    <Compile Include="BLAKETest.cs" />
+    <Compile Include="RandomNumberGenerator.cs" />
+    <Compile Include="KKDFSHA256Test.cs" />
+    <Compile Include="KKDFSHAKE256Test.cs" />
+    <Compile Include="HKDFSHA256Test.cs" />
+    <Compile Include="CaesarTest.cs" />
+    <Compile Include="FialkaTest.cs" />
+    <Compile Include="GroestlTest.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="CRCTest.cs" />
+    <Compile Include="KeccakTest.cs" />
+    <Compile Include="CamelliaTest.cs" />
+    <Compile Include="MorseCodeTest.cs" />
+    <Compile Include="CostFunctionTest.cs" />
+    <Compile Include="CrypPluginBase\CStream.cs" />
+    <Compile Include="DESTest.cs" />
+    <Compile Include="EnigmaTest.cs" />
+    <Compile Include="GrainV1Test.cs" />
+    <Compile Include="HC128Test.cs" />
+    <Compile Include="HMACTest.cs" />
+    <Compile Include="M209Test.cs" />
+    <Compile Include="MD5Test.cs" />
+    <Compile Include="MD5\Algorithm\PresentableMD5Test.cs" />
+    <Compile Include="MD5\Presentation\Helpers\PresentationControlFactoryTest.cs" />
+    <Compile Include="Mickey2Test.cs" />
+    <Compile Include="NihilistTest.cs" />
+    <Compile Include="PlayfairTest.cs" />
+    <Compile Include="PRESENTTest.cs" />
+    <Compile Include="PrimesGeneratorTest.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="pkcsTest.cs" />
+    <Compile Include="PurpleTest.cs" />
+    <Compile Include="RabbitTest.cs" />
+    <Compile Include="RC2Test.cs" />
+    <Compile Include="RC4Test.cs" />
+    <Compile Include="RIPEMD160Test.cs" />
+    <Compile Include="Salsa20Test.cs" />
+    <Compile Include="ScytaleTest.cs" />
+    <Compile Include="SHATest.cs" />
+    <Compile Include="SosemanukTest.cs" />
+    <Compile Include="TemplateAndPluginTests\PluginTestScenario.cs" />
+    <Compile Include="TemplateAndPluginTests\TemplateAndPluginTests.cs" />
+    <Compile Include="TemplateAndPluginTests\TemplateXMLTest.cs" />
+    <Compile Include="TemplateAndPluginTests\TemplateLoadingTest.cs" />
+    <Compile Include="TemplateAndPluginTests\TemplateTestScenario.cs" />
+    <Compile Include="TemplateAndPluginTests\TestScenario.cs" />
+    <Compile Include="TestHelpers.cs" />
+    <Compile Include="TigerTest.cs" />
+    <Compile Include="TranspositionTest.cs" />
+    <Compile Include="TriviumTest.cs" />
+    <Compile Include="VigenereTest.cs" />
+    <Compile Include="WhirlpoolTest.cs" />
+    <Compile Include="WizardConfigTest.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrypPluginBase\CrypPluginBase.csproj">
+      <Project>{25db2b47-a457-4ec2-960b-395ce07ae093}</Project>
+      <Name>CrypPluginBase</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\ADFGVX\ADFGVX.csproj">
+      <Project>{9b9cd0e9-d048-45fd-bf0f-7c5a8e714aa2}</Project>
+      <Name>ADFGVX</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\CostFunction\CostFunction.csproj">
+      <Project>{3C72FF93-48C2-4929-B3B2-83F165AAE636}</Project>
+      <Name>CostFunction</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\Fialka\Fialka.csproj">
+      <Project>{92c31d1c-a348-4c4d-b591-36d51f48f401}</Project>
+      <Name>Fialka</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\HKDFSHA256\HKDFSHA256.csproj">
+      <Project>{103b3660-fcd0-486a-9712-7fd50f7e0593}</Project>
+      <Name>HKDFSHA256</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\KKDFSHA256\KKDFSHA256.csproj">
+      <Project>{bcd9636f-c0dc-411b-8dd2-ce6933fcc9ec}</Project>
+      <Name>KKDFSHA256</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\KKDFSHAKE256\KKDFSHAKE256.csproj">
+      <Project>{5c8fa726-5867-42ab-ab6d-801340967dcb}</Project>
+      <Name>KKDFSHAKE256</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\MD5\MD5.csproj">
+      <Project>{1137719A-7468-4DEF-84B1-77AB82049656}</Project>
+      <Name>MD5</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\PKCS5\PKCS5.csproj">
+      <Project>{80200C92-77FC-4508-B520-D51530BE2608}</Project>
+      <Name>PKCS5</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\RandomNumberGenerator\RandomNumberGenerator.csproj">
+      <Project>{179e9abf-34fa-4dc5-b8ce-72b9bd090deb}</Project>
+      <Name>RandomNumberGenerator</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\CrypPlugins\Wizard\Wizard.csproj">
+      <Project>{FF247A82-21AD-4010-B2FB-D93EE2B02677}</Project>
+      <Name>Wizard</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\LibSource\SSCext\SSCext.csproj">
+      <Project>{E46A6AA6-56EE-4AE5-8725-DCD07DC95527}</Project>
+      <Name>SSCext</Name>
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\WorkspaceManagerModel\WorkspaceManagerModel.csproj">
+      <Project>{C35A6E71-D6FE-478B-A12D-FAD54FC4EDC9}</Project>
+      <Name>WorkspaceManagerModel</Name>
+      <Private>False</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

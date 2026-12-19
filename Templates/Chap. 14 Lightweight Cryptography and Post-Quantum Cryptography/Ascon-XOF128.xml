@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+
+<!-- File name: ASCON-XOF128.xml -->
+<!-- Last edited: 2025.11.28 -->
+
+<!-- English section -->
+<title lang="en">ASCON XOF128</title>
+
+<summary lang="en">
+Extendable-Output Function using the <i>ASCON XOF128</i> algorithm.
+</summary>
+
+<description lang="en">
+ASCON XOF128 is a lightweight extendable-output function (XOF) that can
+produce an output of any length. It is part of the ASCON family chosen by
+NIST for lightweight cryptography.
+
+It is especially useful for:
+<ul>
+    <li><b>Hashing with variable output size</b></li>
+    <li>Key derivation</li>
+    <li>Random oracle–like operations</li>
+</ul>
+
+Properties:
+<ul>
+    <li>Efficient on low-power and embedded devices</li>
+    <li>Provides strong security guarantees</li>
+    <li>Supports arbitrary-length output</li>
+</ul>
+</description>
+
+<!-- Icon used by CrypTool -->
+<icon file="Ascon-XOF128.png"/>
+
+<!-- Link to your plugin -->
+<relevantPlugins>
+    <plugin name="ASCON_XOF128"/>
+</relevantPlugins>
+
+</sample>

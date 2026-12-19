@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TemplateDescription language="zh-TW">
+  <Title>TLS 1.3 Record</Title>
+  <Description>使用 TLS 1.3 AES-GCM 展示 Client 與 Server 雙向的應用資料加密、解密及完整性驗證。</Description>
+  <Icon>TLS13_Record.png</Icon>
+  <Category>TLS 1.3</Category>
+</TemplateDescription>

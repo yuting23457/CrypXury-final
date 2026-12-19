@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: RSA_OAEP.xml -->
+    <!-- Last edited: 2025.11.29 -->
+
+    <title lang="en">RSA OAEP</title>
+
+    <summary lang="en">
+        RSA encryption using Optimal Asymmetric Encryption Padding (OAEP).
+    </summary>
+
+    <description lang="en">
+        RSA-OAEP is a secure padding method used together with RSA to protect
+        messages from chosen-ciphertext attacks. The plugin implements the
+        OAEP standard used in practical cryptosystems.
+
+        <newline/><newline/>
+        You may:
+        <ul>
+            <li>Generate RSA key pairs</li>
+            <li>Encrypt data using OAEP padding</li>
+            <li>Decrypt OAEP-protected ciphertexts</li>
+        </ul>
+    </description>
+
+    <icon file="RSA_OAEP.png"/>
+    <keywords>rsa, oaep, public-key, encryption, asymmetric</keywords>
+
+    <relevantPlugins>
+        <plugin name="RSA_OAEP"/>
+    </relevantPlugins>
+</sample>

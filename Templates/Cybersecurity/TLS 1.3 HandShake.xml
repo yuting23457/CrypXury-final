@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TemplateDescription language="zh-TW">
+  <Title>TLS 1.3 Handshake</Title>
+  <Description>展示 TLS 1.3 ClientHello、ServerHello、ECDHE 金鑰協商、PKI 憑證驗證及 Finished 流程。</Description>
+  <Icon>TLS13_Handshake.png</Icon>
+  <Category>TLS 1.3</Category>
+</TemplateDescription>

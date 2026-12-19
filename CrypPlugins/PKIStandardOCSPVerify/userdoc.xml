@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+  <head>
+    <title>PKI Standard OCSP Verify</title>
+  </head>
+  <body>
+    <p>
+      Verifies a standard OCSP response for a standard X.509 certificate.
+      The component works offline: it uses the certificate, issuer CA certificate,
+      and OCSP response bytes supplied through input ports.
+    </p>
+    <p>
+      A GOOD or REVOKED status is trusted only after the OCSP response structure,
+      certificate identifier, freshness, responder authorization, and response
+      signature have been validated.
+    </p>
+  </body>
+</documentation>

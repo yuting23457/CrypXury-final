@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: ElGamal.xml-->
+  <!--Last edited: 2024.11.03-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">ElGamal</title>
+  <summary lang="en">Usage of the <i>ElGamal</i></summary>
+  <description lang="en">The ElGamal is an asymmetric cryptosystem.</description>
+  <keywords>ElGamal</keywords>
+  <replacements lang="en">
+    <replacement key="$p$" value="Prime (p)" label="primeP" toolTip="prime p"/>
+    <replacement key="$g$" value="Generator (g)" label="generator" toolTip="generator g"/>
+    <replacement key="$kg$" value="DSA Key Generator" label="key" toolTip="generate the public key and private key of DSA." />
+    <replacement key="$x$" value="Private Key (x)" label="private key" toolTip="private key x" />
+    <replacement key="$y$" value="Public Key (y)" label="public key" toolTip="public key y" />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$c$" value="ElGamal Converter" label="converter" toolTip="convert the original message to Message(M)." />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$m$" value="Message (M)" label="message" toolTip="message (plaintext)" />
+    <replacement key="$encrypt$" value="ElGamal Encryption" label="encryption" toolTip="execution of ElGamal encryption." />
+    <replacement key="$decrypt$" value="ElGamal Decryption" label="decryption" toolTip="execution of ElGamal decryption." />
+    <replacement key="$r$" value="Signature (r)" label="signature r" toolTip="signature r" />
+    <replacement key="$s$" value="Signature (s)" label="signature s" toolTip="signature s" />
+    <replacement key="$result$" value="Verification Result" label="result" toolTip="verify result (boolean)" />
+    <replacement key="$attack$" value="Attacker" label="result" toolTip="verify result (boolean)" />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="ElGamal.png" />
+  <relevantPlugins>
+    <plugin name="ElGamal" />
+    <plugin name="ElGamal Key Generator" />
+    <plugin name="ElGamal Parameter Generator" />
+    <plugin name="ElGamal Convertor" />
+    <plugin name="SHA" />
+  </relevantPlugins>
+</sample>

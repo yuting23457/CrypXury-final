@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+	<language culture="en"/>
+
+	<introduction lang="en">
+		The ECDSA (Elliptic Curve Digital Signature Algorithm) Domain Parameters plugin allows users to generate elliptic curve parameters for ECDSA signatures. It supports several well-known curves, including secp256k1, secp384r1, and secp521r1. This plugin is essential for cryptography education and experimentation, enabling users to understand the underlying mathematics and parameters of elliptic curves.
+	</introduction>
+
+	<usage lang="en">
+		1. **Select Curve Name**:
+		Choose the desired elliptic curve from the dropdown list. The available options are:
+		- secp256r1
+		- secp384r1
+		- secp521r1
+
+		2. **Execute**:
+		Click the "Execute" button to generate the curve parameters. Upon successful execution, the output will include the curve parameters, generator point, and order of the curve.
+
+		3. **View Outputs**:
+		After execution, you can view the generated curve parameters:
+		- Curve Parameters (p, a, b)
+		- Generator G (in the format G = (Gx, Gy))
+		- Order n of the curve
+	</usage>
+
+	<presentation lang="en">
+		The ECDSA Domain Parameters plugin provides a simple interface for selecting an elliptic curve and generating the associated parameters. After selecting a curve from the dropdown menu, users can execute the operation to receive the output parameters. This interface is designed to facilitate learning and experimentation with elliptic curve cryptography.
+	</presentation>
+
+	<references>
+		<linkReference id="ecdsa-wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm" lang="en"/>
+			<caption lang="en">Elliptic Curve Digital Signature Algorithm (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="nist-ecdsa">
+			<link url="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-4.pdf" lang="en"/>
+			<caption lang="en">NIST: Digital Signature Standard (DSS) - FIPS 186-4</caption>
+		</linkReference>
+	</references>
+</documentation>

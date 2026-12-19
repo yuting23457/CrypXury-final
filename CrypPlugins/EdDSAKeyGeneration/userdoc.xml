@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+	<language culture="en"/>
+
+	<introduction lang="en">
+		The EdDSA Key Generation plugin generates an Edwards-Curve Digital Signature Algorithm (EdDSA) key pair based on the selected elliptic curve (e.g., Ed25519 or Ed448).
+		EdDSA is a modern, efficient digital signature scheme providing robust security for cryptographic applications.
+	</introduction>
+
+	<usage lang="en">
+		To use the EdDSA Key Generation plugin:
+		<newline />
+		1. Select the desired elliptic curve from the dropdown menu: Ed25519 or Ed448.
+		<newline />
+		2. Click the "Generate Key" button to create the public-private key pair.
+		<newline /><newline />
+		Upon execution, the plugin outputs:
+		<newline />
+		1. The Public Key as a hexadecimal string representing the encoded key.
+		<newline />
+		2. The Private Key as a hexadecimal string representing the encoded key.
+		<newline /><newline />
+		<b>Notes:</b>
+		<newline />
+		- Ed25519 uses the SHA-512 hash function, a 256-bit private key, and a cofactor of 8.
+		<newline />
+		- Ed448 uses the SHAKE-256 hash function, a 448-bit private key, and a cofactor of 4.
+	</usage>
+
+	<presentation lang="en">
+		The EdDSA Key Generation plugin includes a simple graphical user interface (GUI) to:
+		<newline />
+		- Select the elliptic curve.
+		<newline />
+		- Generate keys and display their values.
+	</presentation>
+
+	<references>
+		<linkReference id="eddsa-wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Edwards-curve_Digital_Signature_Algorithm" lang="en"/>
+			<caption lang="en">Edwards-Curve Digital Signature Algorithm (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="nist-eddsa">
+			<link url="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5-draft.pdf" lang="en"/>
+			<caption lang="en">NIST: Digital Signature Standard (DSS) - Draft FIPS 186-5</caption>
+		</linkReference>
+	</references>
+</documentation>

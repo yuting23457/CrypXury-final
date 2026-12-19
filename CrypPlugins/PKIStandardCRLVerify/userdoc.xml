@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Verifies whether a standard X.509 CRL applies to a standard X.509 certificate.
+  </summary>
+  <description>
+    The component checks certificate and CRL format, CRL issuer, CRL validity, issuer CA certificate suitability, CRL signature, and whether the certificate serial number is present in the CRL. It does not download CRLs or send OCSP requests.
+  </description>
+</documentation>

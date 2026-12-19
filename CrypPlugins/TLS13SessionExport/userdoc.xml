@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <language culture="en"/>
+  <language culture="zh-TW"/>
+  <introduction lang="en">
+    TLS 1.3 Session State Export writes the negotiated application write keys and IVs to a CrypXury .cxtls13 file so a separate educational Record workflow can reuse them. The negotiated cipher suite is resolved from the canonical Handshake transcript. The file does not contain the transcript, private keys, Handshake Secret, Master Secret, or application traffic secrets.
+  </introduction>
+  <introduction lang="zh-TW">
+    TLS 1.3 工作階段狀態匯出元件會將已協商的應用資料寫入金鑰與 IV 寫入 CrypXury .cxtls13 檔案，讓另一個教育用途的 Record 工作流程使用。密碼套件由標準交握逐位元組資料判定。檔案不包含交握逐位元組資料、私密金鑰、Handshake Secret、Master Secret 或應用資料流量祕密。
+  </introduction>
+  <usage lang="en">
+    Connect the client/server application keys and IVs from TLS13ApplicationKeySchedule and Handshake Transcript Through Server Finished from TLS13ServerFinished. Choose an output directory and file name. The .cxtls13 extension is appended automatically. Existing files are replaced only when Overwrite Existing File is enabled.
+
+    WARNING: This file contains plaintext TLS 1.3 application traffic key material. Anyone who obtains it may be able to decrypt or forge records protected by these keys. Use it only with synthetic educational sessions, store it temporarily, and delete it after testing. Real TLS implementations do not transfer session write keys between handshake and record processing through plaintext files.
+
+    .cxtls13 is a CrypXury educational/testing format and is not a standardized TLS file format.
+  </usage>
+  <usage lang="zh-TW">
+    請從 TLS13ApplicationKeySchedule 連接用戶端與伺服器的應用資料金鑰及 IV，並從 TLS13ServerFinished 連接 Handshake Transcript Through Server Finished。選擇輸出目錄與檔名；系統會自動加上 .cxtls13 副檔名。只有啟用「覆寫現有檔案」時才會取代既有檔案。
+
+    警告：此檔案包含明文 TLS 1.3 應用資料流量金鑰材料。取得此檔案的人可能可以解密或偽造由這些金鑰保護的紀錄。僅可用於合成的教育工作階段，請暫時保存並在測試後刪除。真實 TLS 實作不會透過明文工作階段狀態檔案，在交握與紀錄處理階段之間傳遞寫入金鑰。
+
+    .cxtls13 是 CrypXury 教育／測試格式，並非標準化 TLS 檔案格式。
+  </usage>
+  <presentation lang="en">There is no dedicated presentation. Session Summary reports only public metadata, lengths, the path, and the security warning; it never displays key or IV values.</presentation>
+  <presentation lang="zh-TW">本元件沒有獨立視覺化介面。Session Summary 僅顯示公開中繼資料、長度、路徑及安全警告，不會顯示金鑰或 IV 值。</presentation>
+</documentation>

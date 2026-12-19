@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+	<language culture="en"/>
+
+	<!-- Introduction Section -->
+	<introduction lang="en">
+		The Chinese Remainder Theorem (CRT) is a theorem of number theory that allows one to solve systems of simultaneous modular equations. This plugin implements the CRT to find solutions to systems of congruences, making it useful in various applications such as cryptography and coding theory.
+	</introduction>
+
+	<!-- Usage Section -->
+	<usage lang="en">
+		To use this plugin, input the system of congruences, which consists of a set of moduli and remainders. The plugin will compute the solution to the system using the Chinese Remainder Theorem.
+		<newline/>
+		The input should include:
+		<newline/>
+		- A list of moduli (pairwise coprime integers).
+		<newline/>
+		- A list of remainders corresponding to the moduli.
+		<newline/>
+		The output will be the unique solution modulo the product of the moduli.
+	</usage>
+
+	<!-- Presentation Section -->
+	<presentation lang="en">
+		<newline/>
+		The plugin provides a simple interface to input the moduli and remainders. After entering the values, you can click the "Compute" button to solve the system of congruences. The result will be displayed in the output section, showing the solution modulo the product of all moduli.
+		<newline/>
+		Example:
+		<newline/>
+		Input:
+		<newline/>
+		Moduli: 3, 5, 7
+		<newline/>
+		Remainders: 2, 3, 2
+		<newline/>
+		Output:
+		<newline/>
+		The solution to the system is 23 modulo 105.
+	</presentation>
+</documentation>

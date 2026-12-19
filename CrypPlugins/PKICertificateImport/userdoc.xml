@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Imports a CrypXury .cxcert teaching certificate file and outputs the original certificate text for verification workflows.
+  </summary>
+  <description>
+    The component reads the CrypXury certificate file wrapper, extracts the certificate content section, validates it with the shared CrypXury certificate parser, and outputs the Certificate string. It supports only the CrypXury .cxcert format.
+  </description>
+</documentation>

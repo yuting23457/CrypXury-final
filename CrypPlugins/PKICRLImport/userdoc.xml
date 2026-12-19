@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <title>PKI CRL Import</title>
+  <summary>Imports a CrypXury teaching certificate revocation list from a .cxcrl file.</summary>
+  <description>
+    This component restores the CRL List snapshot and creates a compatibility CRL text output
+    containing Revoked Serial lines for existing CrypXury OCSP and certificate verification components.
+  </description>
+</documentation>

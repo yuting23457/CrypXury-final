@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<!-- You can edit this file manually or with the Util/CrypDocumentationEditor -->
+<documentation>
+	<language culture="en"/>
+
+	<introduction lang="en">
+		The "Attacker" plugin is designed to allow users to experiment with message tampering, providing hands-on interaction with cryptographic scenarios. Users can choose to modify a message (tamper) or leave it as-is, thus simulating potential message manipulation in security contexts. This component is ideal for educational purposes in information security and cryptography.
+	</introduction>
+
+	<usage lang="en">
+		1. Input the original message in the component input field.
+		2. Choose whether to "Tamper" the message or proceed without tampering.
+		- Selecting "Tamper" navigates to a tampering screen, where users can edit the message content.
+		- Selecting "No Tamper" displays the original message for review.
+		3. After editing (if tampered), confirm the changes to finalize the tampered message.
+		4. The output is displayed as either the original or modified message, depending on the user's choice.
+	</usage>
+
+	<presentation lang="en">
+		The plugin provides an interactive interface that guides the user through the tampering process:
+		- Initial choice to tamper the message or not.
+		- If "No Tamper" is selected, the original message is displayed for review.
+		- If "Tamper" is chosen, the user is prompted to input modifications to the message.
+		- The final screen displays either the tampered or original message, based on previous choices.
+	</presentation>
+
+	<references>
+		CrypTool Documentation, Tutorials, and further resources can be found at: https://www.cryptool.org
+	</references>
+</documentation>

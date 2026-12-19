@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+  <language culture="en" />
+  <language culture="zh-TW" />
+
+  <introduction lang="en">
+    CrypXury PKI Adventure is an interactive educational simulation of the
+    public key infrastructure lifecycle. It does not generate real keys,
+    certificate requests, certificates, signatures, CRLs, or OCSP responses.
+  </introduction>
+  <introduction lang="zh-TW">
+    CrypXury PKI Adventure（PKI 森林冒險）是公鑰基礎建設生命週期的互動式教學模擬。
+    本元件不會產生真實金鑰、CSR、憑證、數位簽章、CRL 或 OCSP 回應。
+  </introduction>
+
+  <usage lang="en">
+    Drag PKI Adventure into the workspace and open its Presentation. The game
+    can be played immediately without connecting other components or starting
+    workspace execution. Complete KeyGen, CSR, RA, CA, Verify, and Revoke in
+    order. Use Restart before the next visitor plays.
+  </usage>
+  <usage lang="zh-TW">
+    將 PKI Adventure 拖入 Workspace 並開啟 Presentation，即可直接遊玩，不需連接其他元件，
+    也不需按下 Workspace Start。請依序完成 KeyGen、CSR、RA、CA、Verify 與 Revoke。
+    展場下一位觀眾操作前，請按「重新開始」。
+  </usage>
+
+  <presentation lang="en">
+    The route bar shows progress but cannot be used to skip stages. The Hint
+    button provides a friendly clue, and Learn the principle expands a concise
+    technical explanation. The nickname appears in the simulated request,
+    certificate, and completion card.
+  </presentation>
+  <presentation lang="zh-TW">
+    上方路線列只顯示進度，不能用來跳關。「提示」提供友善線索，「了解原理」顯示精簡技術說明。
+    玩家暱稱會出現在模擬申請資料、模擬憑證及完成卡片中。
+  </presentation>
+
+  <references>
+    <link reference="https://www.rfc-editor.org/rfc/rfc5280">RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile</link>
+    <link reference="https://www.rfc-editor.org/rfc/rfc6960">RFC 6960: Online Certificate Status Protocol</link>
+  </references>
+</documentation>

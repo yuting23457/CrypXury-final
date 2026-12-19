@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: ElGamal Signature.xml-->
+  <!--Last edited: 2024.11.03-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">ElGamal Signature</title>
+  <summary lang="en">Usage of the <i>ElGamal Signature</i></summary>
+  <description lang="en">The ElGamal Signatur template is a Digital Signatur template with ElGamal Signature algorithm.</description>
+  <keywords>ElGamal, ElGamal Signatur</keywords>
+  <replacements lang="en">
+    <replacement key="$p$" value="Prime (p)" label="primeP" toolTip="prime p"/>
+    <replacement key="$g$" value="Generator (g)" label="generator" toolTip="generator g"/>
+    <replacement key="$kg$" value="DSA Key Generator" label="key" toolTip="generate the public key and private key of DSA." />
+    <replacement key="$x$" value="Private Key (x)" label="private key" toolTip="private key x" />
+    <replacement key="$y$" value="Public Key (y)" label="public key" toolTip="public key y" />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$sha$" value="SHA" label="sha" toolTip="use sha to hash the original message to hexadeciaml value." />
+    <replacement key="$c$" value="converter" label="converter" toolTip="convert the Message(M) to decimal number." />
+    <replacement key="$om$" value="Original Message" label="original message" toolTip="original message" />
+    <replacement key="$m$" value="Message (M)" label="message" toolTip="message (plaintext)" />
+    <replacement key="$sign$" value="ElGamal Sign" label="sign" toolTip="sign the message to generate the signature." />
+    <replacement key="$verify$" value="ElGamal Verify" label="verify" toolTip="verify the message and the signature." />
+    <replacement key="$r$" value="Signature (r)" label="signature r" toolTip="signature r" />
+    <replacement key="$s$" value="Signature (s)" label="signature s" toolTip="signature s" />
+    <replacement key="$result$" value="Verification Result" label="result" toolTip="verify result (boolean)" />
+    <replacement key="$attack$" value="Attacker" label="result" toolTip="verify result (boolean)" />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="ElGamal Signature.png" />
+  <relevantPlugins>
+    <plugin name="ElGamal Signature" />
+    <plugin name="ElGamal Key Generator" />
+    <plugin name="SHA" />
+  </relevantPlugins>
+</sample>

@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7A9552A9-8BA3-4552-B086-3D713A5A651F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LightweightCryptography</RootNamespace>
+    <AssemblyName>LightweightCryptography</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>..\..\CrypBuild\Release\CrypPlugins\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\CrypBuild\Debug\CrypPlugins\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\BouncyCastle.Cryptography.2.5.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="PresentationFramework">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="LightweightCryptography.cs" />
+    <Compile Include="LightweightCryptographySettings.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CrypPluginBase\CrypPluginBase.csproj">
+      <Project>{25DB2B47-A457-4EC2-960B-395CE07AE093}</Project>
+      <Name>CrypPluginBase</Name>
+      <Private>False</Private>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="userdoc.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%281%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2810%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2811%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2812%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2813%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2814%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2815%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2816%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2817%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2818%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2819%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%282%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2820%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2821%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2822%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2823%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2824%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2825%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2826%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2827%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2828%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2829%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%283%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2830%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2831%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2832%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2833%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2834%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2835%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2836%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2837%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2838%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2839%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%284%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2840%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2841%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2842%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2843%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2844%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2845%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2846%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2847%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2848%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2849%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%285%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2850%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2851%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2852%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2853%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2854%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2855%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2856%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2857%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2858%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2859%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%286%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2860%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2861%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2862%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2863%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2864%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2865%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2866%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2867%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2868%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2869%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%287%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2870%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2871%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2872%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%2873%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%288%29.png" />
+    <Resource Include="images\112-1-CryptoNS_8E-Ch14%289%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\LightweightCryptography.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

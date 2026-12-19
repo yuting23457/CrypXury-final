@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: ML_DSA.xml -->
+    <!-- Last edited: 2025.11.29 -->
+
+    <title lang="en">ML-DSA</title>
+
+    <summary lang="en">
+        Post-quantum digital signature using the ML-DSA algorithm.
+    </summary>
+
+    <description lang="en">
+        ML-DSA is a lattice-based digital signature algorithm submitted to the
+        NIST post-quantum cryptography project. It provides resistance to
+        quantum attacks and is suitable for secure long-term communication.
+
+        <newline/><newline/>
+        The plugin supports:
+        <ul>
+            <li>Key pair generation</li>
+            <li>Signing messages</li>
+            <li>Verifying signatures</li>
+        </ul>
+    </description>
+
+    <icon file="ML_DSA.png"/>
+    <keywords>ml-dsa, post-quantum, signature, pqc, digital signature</keywords>
+
+    <relevantPlugins>
+        <plugin name="ML_DSA"/>
+    </relevantPlugins>
+</sample>

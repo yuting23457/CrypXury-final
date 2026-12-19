@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+	<title lang="en">ECDSA Signature</title>
+	<summary lang="en">
+		Usage of the <i>ECDSA Signature</i>
+	</summary>
+	<description lang="en">ECDSA (Elliptic Curve Digital Signature Algorithm) is a signature algorithm used to ensure data integrity and source authenticity using elliptic curves.</description>
+	<keywords>ECDSA, Signature, SHA, Elliptic Curve</keywords>
+	<replacements lang="en">
+		<replacement key="$message$" value="Message" />
+		<replacement key="$messagerecv$" value="Message Received" />
+		<replacement key="$ecdsasign$" value="ECDSA Signature" />
+		<replacement key="$ecdsaverify$" value="ECDSA Verification" />
+		<replacement key="$verifysuc$" value="Verification result" />
+		<replacement key="$kQ$" value="Public Key Q" />
+		<replacement key="$pubK$" value="(ad0760b944ff114cab007618f0dca06cee8f5e9ead28dff6fbb23939664010cd, a9383b950dfe2fd5f012c2c070a42851f26a9b2a28328d62d45f9462632c48c5)" />
+		<replacement key="$priK$" value="72091833810747870356239565711016091924173423922295918216797492541618425699899" />
+		<replacement key="$kD$" value="Private Key D" />
+		<replacement key="$msg$" value="The quick brown fox jumps over the lazy dog." />
+		<replacement key="$msgrecv$" value="The quick brown fox jumps over the lazy dog." />
+		<replacement key="$memo$" value="{\b ECDSA Signature Template Usage Guide}\line {\b Prerequisites: }ECDSA Key Pair: Public and private keys. Message: Text data or file to be signed.\line
+ {\b Steps:  }\line 1. Select Elliptic Curve: Choose an appropriate elliptic curve (e.g., secp256r1).\line 2. Generate ECDSA Key Pair: Generate the public and private keys based on the selected elliptic curve.\line 
+ 3. Sign the Message: Hash the message. Sign the hash with the ECDSA private key to create the signature.\line 
+ 4. Verify the Signature: Hash the received message. Verify the signature using the ECDSA public key. If the signature is valid, the message is intact." />
+	</replacements>
+	<icon file="ECDSA.png" />
+	<relevantPlugins>
+		<plugin name="ECDSA" />
+		<plugin name="ECDSADomainParameters" />
+		<plugin name="ECDSAKeyGenerator" />
+	</relevantPlugins>
+</sample>

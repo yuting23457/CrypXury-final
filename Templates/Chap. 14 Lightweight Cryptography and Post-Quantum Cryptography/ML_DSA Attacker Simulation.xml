@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: ML_DSA Attacker Simulation.xml -->
+    <!-- Last edited: 2025.11.29 -->
+
+    <title lang="en">ML-DSA Attacker Simulation</title>
+
+    <summary lang="en">
+        Simulation of attacks on the ML-DSA digital signature scheme.
+    </summary>
+
+    <description lang="en">
+        The ML-DSA Attacker Simulation demonstrates possible attack
+        approaches against ML-DSA, a lattice-based signature scheme from the
+        NIST PQC standardization process.
+
+        <newline/><newline/>
+        This plugin allows you to:
+        <ul>
+            <li>Generate ML-DSA key pairs</li>
+            <li>Simulate signature attempts</li>
+            <li>Experiment with attacker parameters</li>
+            <li>Observe verification failure and attack outcomes</li>
+        </ul>
+    </description>
+
+    <icon file="ML_DSA Attacker Simulation.png"/>
+    <keywords>post-quantum, signature, ml-dsa, attacker, pqc, simulation</keywords>
+
+    <relevantPlugins>
+        <plugin name="ML_DSA_Attacker_Simulation"/>
+    </relevantPlugins>
+</sample>

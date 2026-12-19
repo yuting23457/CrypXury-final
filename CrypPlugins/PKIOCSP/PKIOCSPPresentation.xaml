@@ -1,0 +1,12 @@
+<UserControl x:Class="CrypTool.Plugins.PKIOCSP.PKIOCSPPresentation"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="140" Width="280">
+    <Border Background="#EFF4F8" Padding="12">
+        <StackPanel>
+            <TextBlock Text="OCSP Status" FontSize="18" FontWeight="Bold"/>
+            <TextBlock x:Name="StatusText" Text="UNKNOWN" FontSize="22" FontWeight="Bold" Margin="0,12,0,0"/>
+            <TextBlock x:Name="SerialText" Text="Serial: -" Margin="0,4,0,0"/>
+        </StackPanel>
+    </Border>
+</UserControl>

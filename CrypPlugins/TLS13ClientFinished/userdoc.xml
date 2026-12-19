@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <title>TLS 1.3 Standard Client Finished</title>
+  <summary>
+    Constructs the TLS 1.3 client Finished Handshake message.
+  </summary>
+  <description>
+    This component consumes client_handshake_traffic_secret_0 from
+    TLS13KeySchedule and the exact Handshake transcript through Server Finished
+    from TLS13ServerFinished. It verifies that the supplied transcript hash
+    matches the serialized transcript bytes before computing the client
+    Finished message.
+  </description>
+  <description>
+    The client Finished key is derived with HKDF-Expand-Label using the
+    TLS 1.3 label "finished". The verify_data value is HMAC-SHA256 over the
+    transcript hash through Server Finished. The output bytes are a serialized
+    TLS Handshake message: HandshakeType(finished), uint24 body length, and the
+    verify_data body of Hash.length bytes: 32 for SHA-256 or 48 for SHA-384.
+  </description>
+  <description>
+    This component completes the current no-PSK, no-0RTT, no-client-auth
+    educational TLS 1.3 Handshake transcript. It does not use outputs from
+    TLS13ApplicationKeySchedule. It does not derive the resumption_master_secret
+    because session resumption and PSK teaching are outside the current scope.
+  </description>
+  <description>
+    This component does not implement Record protection, TLSCiphertext,
+    TLSPlaintext, TLSInnerPlaintext, AEAD encryption, nonce construction,
+    sequence numbers, Alert Protocol messages, NewSessionTicket, PSK, 0-RTT,
+    client authentication, KeyUpdate, or TLS 1.2.
+  </description>
+</documentation>

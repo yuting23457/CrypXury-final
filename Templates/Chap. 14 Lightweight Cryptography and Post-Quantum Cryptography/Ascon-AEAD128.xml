@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+
+<!-- File name: ASCON-AEAD128.xml -->
+<!-- Last edited: 2025.11.28 -->
+
+<!-- English -->
+<title lang="en">ASCON AEAD128</title>
+
+<summary lang="en">
+Authenticated encryption using the <i>ASCON AEAD128</i> algorithm.
+</summary>
+
+<description lang="en">
+ASCON AEAD128 is a lightweight authenticated encryption algorithm
+selected as part of the NIST LWC standardization process. It provides
+confidentiality, integrity, and authenticity for messages.
+
+You may provide:
+<ul>
+    <li><b>Key</b> (128-bit)</li>
+    <li><b>Nonce</b> (128-bit)</li>
+    <li><b>Plaintext</b> or <b>Ciphertext</b></li>
+    <li><b>Associated Data (AD)</b></li>
+</ul>
+</description>
+
+<icon file="Ascon-AEAD128.png"/>
+
+<relevantPlugins>
+    <plugin name="ASCON_AEAD128"/>
+</relevantPlugins>
+
+</sample>

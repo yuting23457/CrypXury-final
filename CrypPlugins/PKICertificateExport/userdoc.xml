@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<documentation>
+  <summary>
+    Exports a CrypXury teaching certificate as a .cxcert text file for use in another CrypTool template.
+  </summary>
+  <description>
+    This component stores the CrypXury X.509-like educational certificate text. It does not create DER, PEM, PKCS#12, PFX, or a real production X.509 certificate file.
+  </description>
+</documentation>

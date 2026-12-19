@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<!-- You can edit this file manually or with the Util/CrypDocumentationEditor -->
+<documentation>
+  <language culture="en"/>
+  <language culture="de-DE"/>
+
+  <introduction lang="en">
+    TLS 1.3 Standard ClientHello constructs a real RFC 8446 ClientHello Handshake message for educational TLS 1.3 workflows. It is separate from the legacy teaching TLS ClientHello component.
+  </introduction>
+
+  <introduction lang="de-DE">
+    TLS 1.3 Standard ClientHello erstellt eine reale RFC-8446-ClientHello-Handshake-Nachricht fuer didaktische TLS-1.3-Workflows. Die Komponente ist von der bisherigen Legacy-Lehrkomponente TLS ClientHello getrennt.
+  </introduction>
+
+  <usage lang="en">
+    The component serializes a TLS 1.3 ClientHello body and frames it as a TLS Handshake message: HandshakeType(client_hello), uint24 body length, and ClientHello body. It does not prepend a TLS Record header and does not establish a network connection.
+
+    The ClientHello uses legacy_version 0x0303 as required for TLS 1.3 compatibility. TLS 1.3 support is advertised through supported_versions = 0x0304. The Cipher Suite setting offers either TLS_AES_128_GCM_SHA256 (the default) or TLS_AES_256_GCM_SHA384. The ECDHE Named Group setting independently selects secp256r1 (P-256, the default) or secp384r1 (P-384). The Signature Scheme setting independently advertises either ecdsa_secp256r1_sha256 (the default) or ecdsa_secp384r1_sha384 for server CertificateVerify.
+
+    The supported_groups and key_share extensions contain exactly the selected named group. The key_share is a real ephemeral public key encoded as an uncompressed EC point, 0x04 || X || Y: 65 bytes for P-256 or 97 bytes for P-384. The private ephemeral key is kept only as an opaque BouncyCastle object output for later ECDHE computation. It is not included in the summary, Base64 output, XML text, or log messages.
+
+    Server Name (SNI) is optional. If the Server Name setting is empty, the server_name extension is omitted. If present, it is serialized as a host_name entry. No DNS lookup, certificate validation, or server contact is performed.
+  </usage>
+
+  <usage lang="de-DE">
+    Die Komponente serialisiert einen TLS-1.3-ClientHello-Body und rahmt ihn als TLS-Handshake-Nachricht: HandshakeType(client_hello), uint24 Body-Laenge und ClientHello-Body. Es wird kein TLS-Record-Header vorangestellt und keine Netzwerkverbindung aufgebaut.
+
+    Der ClientHello verwendet legacy_version 0x0303. Die Einstellung Cipher Suite bietet TLS_AES_128_GCM_SHA256 (Standardwert) oder TLS_AES_256_GCM_SHA384 an. Die unabhaengige Einstellung ECDHE Named Group waehlt secp256r1 (P-256, Standardwert) oder secp384r1 (P-384). Die ebenfalls unabhaengige Einstellung Signature Scheme bietet ecdsa_secp256r1_sha256 (Standardwert) oder ecdsa_secp384r1_sha384 fuer Server CertificateVerify an.
+
+    Die Erweiterungen supported_groups und key_share enthalten genau die ausgewaehlte Gruppe. key_share enthaelt einen echten ephemeren Public Key als unkomprimierten EC-Punkt 0x04 || X || Y: 65 Bytes fuer P-256 oder 97 Bytes fuer P-384. Der private ephemeral Schluessel wird nur als opaques BouncyCastle-Objekt fuer eine spaetere ECDHE-Berechnung ausgegeben. Er erscheint nicht in der Zusammenfassung, nicht in Base64-Ausgaben, nicht im XML-Text und nicht in Logmeldungen.
+
+    Server Name (SNI) ist optional. Ist die Einstellung leer, wird die server_name-Erweiterung ausgelassen. Ist ein Wert vorhanden, wird er als host_name-Eintrag serialisiert. Es erfolgen keine DNS-Aufloesung, keine Zertifikatspruefung und kein Serverkontakt.
+  </usage>
+
+  <presentation lang="en">
+    This component has no dedicated visual presentation in this phase. Use the ClientHello Summary output for the educational field overview and ClientHello Bytes as the canonical protocol output.
+  </presentation>
+
+  <presentation lang="de-DE">
+    Diese Komponente besitzt in dieser Phase keine eigene visuelle Darstellung. Die Ausgabe ClientHello Summary zeigt die didaktische Felduebersicht; ClientHello Bytes ist die kanonische Protokollausgabe.
+  </presentation>
+
+  <references>
+    <reference>
+      <title>RFC 8446 - The Transport Layer Security (TLS) Protocol Version 1.3</title>
+      <url>https://www.rfc-editor.org/rfc/rfc8446</url>
+    </reference>
+  </references>
+</documentation>

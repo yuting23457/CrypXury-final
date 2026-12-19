@@ -1,0 +1,177 @@
+﻿<UserControl x:Class="CrypTool.Plugins.AI_follow.AI_followPresentation"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#F3F6FA"
+             MinWidth="420"
+             MinHeight="260">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="15">
+
+            <TextBlock Text="AI 教學回應"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Margin="0,0,0,10"/>
+
+            <TextBlock Text="第一輪 AI 回應："
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,5"/>
+
+            <TextBox x:Name="PreviousAnswerTextBox"
+                     IsReadOnly="True"
+                     AcceptsReturn="True"
+                     TextWrapping="Wrap"
+                     MinHeight="120"
+                     Margin="0,0,0,15"/>
+
+            <TextBlock Text="這個回應是否有幫助？"
+                       FontSize="16"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,8"/>
+
+            <StackPanel Orientation="Horizontal">
+
+                <Button x:Name="SatisfiedButton"
+                        Content="已了解 結束提問"
+                        Width="120"
+                        Height="42"
+                        Margin="0,0,12,0"
+                        FontSize="14"
+                        FontWeight="SemiBold"
+                        Foreground="#263238"
+                        Background="#DCE8F5"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="SatisfiedButton_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                            CornerRadius="12"
+                            Padding="10">
+                            <ContentPresenter
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+
+                <Button x:Name="NotSatisfiedButton"
+                        Content="繼續提問"
+                        Width="130"
+                        Height="42"
+                        FontSize="14"
+                        FontWeight="SemiBold"
+                        Foreground="#263238"
+                        Background="#DCE8F5"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="NotSatisfiedButton_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                        CornerRadius="12"
+                        Padding="10">
+                                <ContentPresenter
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+            </StackPanel>
+
+            <TextBlock x:Name="FeedbackText"
+                       Margin="0,12,0,0"
+                       TextWrapping="Wrap"/>
+            <StackPanel x:Name="FollowupPanel"
+            Visibility="Collapsed"
+            Margin="0,15,0,0">
+
+                <Separator Margin="0,0,0,12"/>
+
+                <TextBlock Text="還有哪些地方不清楚？"
+               FontSize="16"
+               FontWeight="SemiBold"
+               Margin="0,0,0,6"/>
+
+                <!-- 歷史追問 -->
+                <StackPanel x:Name="ConversationHistoryPanel"
+                    Margin="0,10,0,10"/>
+
+                <TextBlock x:Name="FollowupInputTitle"
+                    Text="請輸入希望 AI 進一步說明的問題（第一次追問）："
+                    Margin="0,0,0,6"/>
+
+                <TextBox x:Name="FollowupQuestionTextBox"
+             AcceptsReturn="True"
+             TextWrapping="Wrap"
+             MinHeight="80"
+             VerticalScrollBarVisibility="Auto"
+             BorderBrush="#CBD5E1"
+             Margin="0,0,0,8"/>
+
+                <Button x:Name="SubmitFollowupButton"
+                    Content="➜ 送出追問"
+                    Width="120"
+                    Height="40"
+                    HorizontalAlignment="Right"
+                    FontSize="14"
+                    FontWeight="SemiBold"
+                    Foreground="Black"
+                    Background="#DCE8F5"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="SubmitFollowupButton_Click">
+
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                    CornerRadius="12"
+                    Padding="10">
+                                <ContentPresenter
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+
+                </Button>
+
+                <TextBlock x:Name="SubmitStatusText"
+               Text=""
+               Margin="0,10,0,0"
+               TextWrapping="Wrap"/>
+
+                <Border x:Name="FollowupAnswerBorder"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                CornerRadius="5"
+                Padding="10"
+                Margin="0,15,0,0"
+                Visibility="Collapsed"> 
+
+                    <StackPanel>
+
+                        <TextBlock Text="AI 進一步說明"
+                   FontSize="16"
+                   FontWeight="SemiBold"
+                   Margin="0,0,0,6"/>
+
+                        <TextBox x:Name="FollowupAnswerTextBox"
+                 IsReadOnly="True"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 MinHeight="120"
+                 VerticalScrollBarVisibility="Auto"/>
+
+                    </StackPanel>
+
+                </Border>
+
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+
+</UserControl>

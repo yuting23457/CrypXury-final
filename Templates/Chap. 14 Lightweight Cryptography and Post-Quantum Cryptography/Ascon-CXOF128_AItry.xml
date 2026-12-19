@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+    <!-- File: Ascon-CXOF128_AItry.xml -->
+    <!-- Last edited: 2026.07.25 -->
+
+    <title lang="en">Ascon-CXOF128_AItry</title>
+
+    <summary lang="en">
+        Customized extendable-output hashing using the Ascon-CXOF128 algorithm with AI-assisted explanation.
+    </summary>
+
+    <description lang="en">
+        This template demonstrates the Ascon-CXOF128 customized extendable-output function
+        together with the AI_try educational assistant.
+
+        Students can execute the algorithm, observe the generated output,
+        and receive AI-generated explanations of the current execution,
+        helping them understand the algorithm, parameters, output, and
+        related cryptographic concepts.
+
+        <newline/><newline/>
+        The template demonstrates:
+        <ul>
+            <li>Message input</li>
+            <li>Customization string input</li>
+            <li>Variable output length</li>
+            <li>Hash output in hexadecimal and byte formats</li>
+            <li>AI-assisted explanation of the execution result</li>
+        </ul>
+    </description>
+
+    <icon file="Ascon-CXOF128_AItry.png"/>
+
+    <keywords>
+        ascon, cxof, xof, lightweight cryptography,
+        hash, customization, ai, education, cryptxplore
+    </keywords>
+
+    <relevantPlugins>
+        <plugin name="Ascon_CXOF128"/>
+        <plugin name="AI_try"/>
+    </relevantPlugins>
+
+</sample>

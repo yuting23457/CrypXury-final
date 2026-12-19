@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: DH+AES.xml-->
+  <!--Last edited: 2024.09.10-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">DH+AES</title>
+  <summary lang="en">Usage of the <i>DH+AES</i> cipher</summary>
+  <description lang="en">The DH+AES template offers a robust encryption solution by integrating two widely-used cryptographic algorithms: Diffie-Hellman Key Exchange and AES. This template facilitates the encryption and decryption of sensitive data, ensuring confidentiality and integrity during data transmission. </description>
+  <keywords>DH, RSA, AES, DH+AES</keywords>
+  <replacements lang="en">
+    <replacement key="$Plaintext$" value="Plaintext" />
+    <replacement key="$Ciphertext$" value="Ciphertext" />
+    <replacement key="$p$" value="Prime(p)" />
+    <replacement key="$g$" value="Generator(g)" />
+    <replacement key="$q$" value="Alice's secret(q)" />
+    <replacement key="$r$" value="Bob's secret(r)" />
+    <replacement key="$SSA$" value="Shared secret (calculated by Alice)" />
+    <replacement key="$SSB$" value="Shared secret (calculated by Bpb)" />
+    <replacement key="$Sa$" value="Alice's shared secret" />
+    <replacement key="$Sb$" value="Bob's shared secret" />
+    <replacement key="$Ka$" value="Alice's key" />
+    <replacement key="$Kb$" value="Bob's key" />
+    <replacement key="$IV$" value="Initialization Vector(IV)" />
+    <replacement key="$encrypt$" value="AES Encryption" />
+    <replacement key="$decrypt$" value="AES Decryption" />
+    <replacement key="$memo$" value="This experiment template demonstrates how to use the Diffie-Hellman key exchange to generate a shared key and convert it into a symmetric encryption key using SHA-256. Each party, Alice and Bob, computes the shared secret and hashes it using SHA-256. Alice encrypts a message using the AES encryption algorithm and sends it to Bob, who decrypts it using the same key. This process showcases secure key exchange and message encryption and decryption techniques, ensuring the confidentiality and integrity of messages over an insecure channel." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="DH+AES.png" />
+  <relevantPlugins>
+    <plugin name="DH" />
+    <plugin name="AES" />
+  </relevantPlugins>
+</sample>

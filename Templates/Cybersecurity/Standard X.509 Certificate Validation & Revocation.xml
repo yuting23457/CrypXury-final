@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <title lang="en">Standard X.509 Certificate Validation &amp; Revocation</title>
+  <summary lang="en">Validates a real X.509 certificate and compares certificate, CRL, and OCSP revocation results.</summary>
+  <description lang="en">
+    This template demonstrates real-world standard X.509 certificate validation and revocation checking.
+    A standard website certificate and its issuer CA certificate are imported and used to validate the certificate chain,
+    signature, validity period, hostname, key usage, and related certificate information.
+    <newline /><newline />
+    The issuer CRL can be imported and cryptographically verified before checking whether the certificate serial number
+    is present in the revocation list. The same certificate can also be checked using standard OCSP by building an OCSP
+    request, sending it to the responder, and verifying the returned OCSP response, responder identity, signature,
+    freshness, and certificate status.
+    <newline /><newline />
+    Use this template to compare the results of certificate validation, CRL-based revocation checking, and OCSP-based
+    revocation checking for the same X.509 certificate.
+  </description>
+  <keywords>X.509, certificate, validation, revocation, CRL, OCSP, certificate chain, hostname, CA, PKI</keywords>
+  <icon file="PKIStandardX509Validation.png" />
+  <relevantPlugins>
+    <plugin name="PKIStandardCertificateImport" />
+    <plugin name="PKIStandardCertificateVerify" />
+    <plugin name="PKIStandardCRLImport" />
+    <plugin name="PKIStandardCRLVerify" />
+    <plugin name="PKIStandardOCSPRequest" />
+    <plugin name="PKIStandardOCSPClient" />
+    <plugin name="PKIStandardOCSPVerify" />
+    <plugin name="TextInput" />
+    <plugin name="TextOutput" />
+  </relevantPlugins>
+</sample>

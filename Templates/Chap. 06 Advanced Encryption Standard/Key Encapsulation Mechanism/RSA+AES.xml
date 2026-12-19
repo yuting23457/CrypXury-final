@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: RSA+AES.xml-->
+  <!--Last edited: 2024.05.07-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">RSA+AES</title>
+  <summary lang="en">Usage of the <i>R</i> cipher</summary>
+  <description lang="en">The RSA+AES template offers a robust encryption solution by integrating two widely-used cryptographic algorithms: RSA and AES. This template facilitates the encryption and decryption of sensitive data, ensuring confidentiality and integrity during data transmission. </description>
+  <keywords>RSA, AES, RSA+AES</keywords>
+  <replacements lang="en">
+    <replacement key="$Plaintext$" value="Message" />
+    <replacement key="$Ciphertext$" value="Ciphertext" />
+    <replacement key="$Secret Key$" value="Secret Key(SK)" />
+    <replacement key="$Encrypted SK$" value="encrypted SK" />
+    <replacement key="$Random Number Generator$" value="Initial Vector(IV)" />
+    <replacement key="$memo$" value="RSA+AES模板結合了RSA和AES兩種加密演算法，提供了一個完整的加密方案。使用者可以生成RSA金鑰對，加密隨機生成的AES密鑰，並使用AES密鑰來加密和解密訊息。這個模板適用於安全地傳輸敏感資料，例如網絡通信或資料傳輸，保護通信資料的機密性和完整性。\n\nThis RSA+AES template combines the RSA and AES encryption algorithms, providing a comprehensive encryption solution. Users can generate RSA key pairs, encrypt randomly generated AES keys, and use AES keys to encrypt and decrypt messages. This template is suitable for securely transmitting sensitive data, such as network communication or data transfer, preserving the confidentiality and integrity of communication data." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'de' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="de">ADFGVX-Chiffre</title>
+  <summary lang="de">Benutzung der <i>ADFGVX</i>-Chiffre</summary>
+  <description lang="de">ADFGX und ADFGVX sind Verschlüsselungsverfahren, die das deutsche Militär im Ersten Weltkrieg einsetzte. Sie dienten dazu, Nachrichten mittels drahtloser Telegrafie geheim zu übermitteln. Die Verschlüsselung geschieht zweistufig und basiert auf einer Substitution (Ersetzung von Zeichen durch andere), gefolgt von einer Transposition (Vertauschung der Anordnung der Zeichen).<newline /><newline />
+Beide Verfahren wurden vom deutschen Nachrichtenoffizier Fritz Nebel (1891–1967) erfunden. ADFGX wurde zum ersten Mal am 1. März 1918 an der deutschen Westfront eingesetzt. ADFGVX ist der Nachfolger von ADFGX und wurde ab dem 1. Juni 1918 benutzt. Beide Chiffren wurden von dem französischen Offizier Georges Painvin gebrochen.<newline /><newline />
+Quelle: <external ref="http://de.wikipedia.org/wiki/ADFGX" /></description>
+  <keywords lang="de">Weltkrieg, Reihe, Spalte, Morse, Quadrat</keywords>
+  <replacements lang="de">
+    <replacement key="$Plaintext$" value="Klartext" />
+    <replacement key="$Ciphertext$" value="Geheimtext" />
+    <replacement key="$Decrypted_Ciphertext$" value="Entschlüsselter Geheimtext" />
+    <replacement key="$ADFGVX_Encrypt$" value="ADFGVX-Verschlüsselung" />
+    <replacement key="$ADFGVX_Decrypt$" value="ADFGVX-Entschlüsselung" />
+    <replacement key="$memo$" value="Die {\b ADFGVX-Chiffre} wurde im ersten Weltkrieg verwendet und geknackt. Das Besondere an ihr ist, dass sie intern erst substituiert und dann transponiert, wobei die substituierten Bigramme fraktioniert werden. \line\line In dieser Vorlage wird ein Text zuerst mit der ADFGVX-Verschlüsselung verschlüsselt. Dann wird der erzeugte Geheimtext wieder entschlüsselt. Dieser ist bis auf die entfernten Nichtalphabetzeichen identisch mit dem ursprünglichen Klartext.  \line\line Um korrekt verschlüsseln und entschlüsseln zu können, müssen für beide ADFGVX-Komponenten in den Einstellungen dieselben Substitutions- und Transpositionsschlüssel festgelegt sein. Wenn in den Einstellungen für die Verschlüsselung zufällige Schlüssel generiert wurden, müssen diese Schlüssel vor der Entschlüsselung in die Einstellungen der zweiten ADFGVX-Komponente kopiert werden." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="RSA+AES.png" />
+  <relevantPlugins>
+    <plugin name="RSA" />
+    <plugin name="AES" />
+  </relevantPlugins>
+</sample>

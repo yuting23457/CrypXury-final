@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+	<language culture="en"/>
+
+	<introduction lang="en">
+		The EdDSA Signature plugin is used to sign messages and verify signatures using the Edwards-Curve Digital Signature Algorithm (EdDSA).
+		This plugin supports both Ed25519 and Ed448 curves, allowing users to generate signatures and verify them based on the selected curve and corresponding keys.
+	</introduction>
+
+	<usage lang="en">
+		To use the EdDSA Signature plugin:
+		<newline />
+		1. Select the desired elliptic curve from the available options (Ed25519 or Ed448).
+		<newline />
+		2. For signing, provide a valid private key (as a hex string) and the message to be signed.
+		<newline />
+		3. For verification, provide a valid public key (as a hex string) and the signature to be verified.
+		<newline />
+		4. The plugin will output the generated signature upon signing and indicate whether the signature is valid during verification.
+		<newline /><newline />
+		<b>Notes:</b>
+		<newline />
+		- Ed25519 and Ed448 use different key sizes. Ed25519 uses a 32-byte private key and 32-byte public key, while Ed448 uses a 57-byte private key and 57-byte public key.
+		<newline />
+		- Ensure that the correct curve is selected and that the provided keys match the selected curve.
+		<newline />
+		- The generated signature for Ed25519 is 64 bytes, and for Ed448 it is 114 bytes.
+	</usage>
+
+	<presentation lang="en">
+		The EdDSA Signature plugin provides an interface to select the elliptic curve, input keys, and messages. It then signs or verifies the message and displays the generated signature or verification result.
+		The plugin helps users understand the process of signing and verifying messages with the EdDSA algorithm.
+	</presentation>
+
+	<references>
+		<linkReference id="eddsa-wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Edwards-curve_Digital_Signature_Algorithm" lang="en"/>
+			<caption lang="en">Edwards-Curve Digital Signature Algorithm (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="nist-eddsa">
+			<link url="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5-draft.pdf" lang="en"/>
+			<caption lang="en">NIST: Digital Signature Standard (DSS) - Draft FIPS 186-5</caption>
+		</linkReference>
+	</references>
+</documentation>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<!-- You can edit this file manually or with the Util/CrypDocumentationEditor -->
+<documentation>
+	<language culture="en"/>
+
+	<!-- Introduction Section -->
+	<introduction lang="en">
+			The Diffie-Hellman Key Exchange plugin is used to securely exchange cryptographic keys between two parties over a public channel.
+			This protocol enables both parties to agree on a shared secret key that can be used for further encryption and decryption operations.
+	</introduction>
+
+	<!-- Usage Section -->
+	<usage lang="en">
+		To use the Diffie-Hellman Key Exchange plugin:
+		<newline/>
+		Input a large prime number (<b>p</b>) and its generator (<b>g</b>) as the parameters.
+		<newline/>
+		Provide a private key for each party (<b>privateKeyA</b> and <b>privateKeyB</b>).
+		<newline/>
+		The plugin calculates the public keys for both parties (<b>publicKeyA</b> and <b>publicKeyB</b>).
+		<newline/>
+		Finally, the plugin computes the shared secret key (<b>sharedKey</b>) based on the public and private keys.
+		<newline/>
+		<newline/>
+		The shared secret key can then be used as a symmetric key for encryption and decryption in subsequent communications.
+	</usage>
+
+	<!-- Presentation Section -->
+	<presentation lang="en">
+		The Diffie-Hellman Key Exchange plugin is visually represented as a process flow with clear inputs for the prime number, generator,
+		and private keys, along with outputs for the public keys and the shared key. This helps to understand the key exchange process step-by-step.
+		<newline/>
+		Ensure that the prime number (<b>p</b>) is sufficiently large for better security, and the generator (<b>g</b>) is chosen appropriately as a primitive root modulo <b>p</b>.
+	</presentation>
+</documentation>

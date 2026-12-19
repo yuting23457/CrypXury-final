@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<documentation>
+	<language culture="en" />
+	<introduction lang="en">
+		In cryptography, a cipher-based message authentication code (CMAC) is a symmetric-key algorithm used to validate the integrity and authenticity of a message. It is based on a block cipher, such as AES, and operates with a secret cryptographic key.
+		Like other message authentication codes (MACs), CMAC provides assurance of data integrity and authenticity by using a symmetric key shared between the sender and receiver.
+		<newline /><newline />
+		CMAC ensures that if the message is altered in any way, the authentication will fail, and the tampering will be detected. CMAC is standardized by NIST in SP 800-38B and is used in various protocols and systems where symmetric-key cryptography is employed.
+		<newline /><newline />
+		CMAC is widely used as a lightweight, secure alternative to HMAC in certain situations, especially in environments where block ciphers are preferred or where efficiency is key.
+	</introduction>
+	<usage lang="en">
+		In the settings of the component, you can select the block cipher (such as AES) that the CMAC algorithm should use.
+		The data for which to calculate the MAC must be entered at the input "Input stream" as a data stream.
+		The key must be provided as a byte array of appropriate length at the input labeled "Key".
+		The calculated CMAC value is available at the output as a data stream and as a byte array.
+		The length of the CMAC value depends on the selected block cipher and its configuration.
+	</usage>
+	<presentation lang="en"></presentation>
+	<references>
+		<linkReference id="wikipedia">
+			<link url="https://en.wikipedia.org/wiki/Cipher-based_message_authentication_code" lang="en" />
+			<caption lang="en">Cipher-based message authentication code (Wikipedia)</caption>
+		</linkReference>
+		<linkReference id="nist">
+			<link url="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38B.pdf" lang="en" />
+			<caption lang="en">NIST SP 800-38B: Recommendation for Block Cipher Modes of Operation: The CMAC Mode for Authentication (PDF)</caption>
+		</linkReference>
+	</references>
+</documentation>

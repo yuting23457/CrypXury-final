@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: Modular Exponentiation Methods.xml-->
+  <!--Last edited: 2024.11.03-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">Modular Exponentiation Methods</title>
+  <summary lang="en">Usage of the <i>MEM</i> calculation</summary>
+  <description lang="en">The MEM template offers a Modular Exponentiation Methods template, use it to calculate the origin number.</description>
+  <keywords>Modular Exponentiation Methods, MEM</keywords>
+  <replacements lang="en">
+    <replacement key="$input1$" value="x (base)" label="base" toolTip="Number of base value"/>
+    <replacement key="$input2$" value="e (exponent)" label="exponent" toolTip="Number of exponent"/>
+    <replacement key="$input2$" value="n (modulus)" label="modulus" toolTip="Number of modulus"/>
+    <replacement key="$name$" value="Modular Exponentiation Methods (MEM)" toolTip="Compute the result using the Modular Exponentiation Methods"/>
+    <replacement key="$output$" value="M" label="Result" toolTip="The output of x^e mod n"/>
+    <replacement key="$memo$" value="The Modular Exponentiation Methods (MEM) plugin performs modular exponentiation using the left-to-right binary method, a crucial operation in many cryptographic algorithms. By inputting base, exponent, and modulus values, the plugin computes and displays the result efficiently. This tool is ideal for demonstrating and testing cryptographic principles, including secure key exchanges and digital signatures, making it an essential resource for both educational and practical applications in cryptography." />
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="Modular Exponentiation Methods.png" />
+  <relevantPlugins>
+    <plugin name="Modular Exponentiation Methods" />
+  </relevantPlugins>
+</sample>

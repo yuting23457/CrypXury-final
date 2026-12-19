@@ -1,0 +1,49 @@
+<UserControl x:Class="CrypTool.Plugins.PKICRLImport.PKICRLImportPresentation"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="310" Width="430">
+    <Border Background="#EFF4F8" Padding="12">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="CRL Import"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Foreground="#0F172A"/>
+
+            <StackPanel Grid.Row="1" Margin="0,10,0,8">
+                <TextBlock x:Name="StatusText" Text="Status: Waiting"/>
+                <TextBlock x:Name="IssuerText" Text="Issuer: -" Margin="0,5,0,0"/>
+                <TextBlock x:Name="LastUpdateText" Text="Last Update: -" Margin="0,5,0,0"/>
+                <TextBlock x:Name="TotalText" Text="Total Revoked Certificates: -" Margin="0,5,0,0"/>
+            </StackPanel>
+
+            <Border Grid.Row="2"
+                    Background="#FFFFFF"
+                    BorderBrush="#D6DEE8"
+                    BorderThickness="1"
+                    CornerRadius="6"
+                    Padding="8">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <TextBlock x:Name="ListText"
+                               Text="No CRL imported."
+                               FontFamily="Consolas"
+                               FontSize="12"
+                               TextWrapping="Wrap"/>
+                </ScrollViewer>
+            </Border>
+
+            <TextBlock Grid.Row="3"
+                       Text="This component imports a CrypXury teaching CRL snapshot and creates compatibility text for OCSP and certificate verification."
+                       TextWrapping="Wrap"
+                       Foreground="#475569"
+                       Margin="0,8,0,0"/>
+        </Grid>
+    </Border>
+</UserControl>

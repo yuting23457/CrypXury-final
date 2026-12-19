@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+
+<!-- File name: ASCON-Hash256-AI.xml -->
+<!-- Last edited: 2026.9.18 -->
+
+<!-- English section -->
+<title lang="en">ASCON Hash256-AI</title>
+
+<summary lang="en">
+Hashing using the <i>ASCON Hash256 </i> algorithm with AI-assisted learning and explanation.
+</summary>
+
+<description lang="en">
+ASCON Hash256 is a lightweight cryptographic hash function from the
+ASCON family, selected in the NIST lightweight cryptography (LWC)
+standardization process.
+
+It provides:
+<ul>
+    <li><b>256-bit hash output</b></li>
+    <li>Strong preimage and collision resistance</li>
+    <li>High performance on constrained devices</li>
+</ul>
+
+Typical usage includes:
+<ul>
+    <li>Message hashing</li>
+    <li>Integrity verification</li>
+    <li>Hash-based message authentication</li>
+</ul>
+</description>
+
+<!-- Icon used by CrypTool -->
+<icon file="Ascon-Hash256-AI.png"/>
+
+<!-- Link this documentation to your plugin -->
+<relevantPlugins>
+    <plugin name="ASCON_hash256"/>
+    <plugin name="AI_try"/>
+    <plugin name="AI_follow"/>
+</relevantPlugins>
+
+</sample>

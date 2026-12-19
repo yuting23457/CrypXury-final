@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: ChaCha20_Poly1305.xml-->
+  <!--Last edited: 2024.11.0-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">ChaCha20_Poly1305</title>
+  <summary lang="en">Usage of the <i>ChaCha20_Poly1305</i></summary>
+  <description lang="en">The ChaCha20_Poly1305 template is a template of authenticated encryption with associated data.</description>
+  <keywords>AEAD, ChaCha20, Poly1305</keywords>
+  <replacements lang="en">
+    <replacement key="$Plaintext$" value="Plaintext" />
+    <replacement key="$oc$" value="Original Ciphertext" />
+    <replacement key="$mc$" value="Modified Ciphertext" />
+    <replacement key="$IV$" value="IV" />
+    <replacement key="$key$" value="Key" />
+    <replacement key="cp" value="ChaCha20_Poly1305" />
+    <replacement key="attacker" value="Attacker" />
+
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="ChaCha20_Poly1305.png" />
+  <relevantPlugins>
+    <plugin name="ChaCha20_Poly1305" />
+    <plugin name="ChaCha20" />
+  </relevantPlugins>
+</sample>

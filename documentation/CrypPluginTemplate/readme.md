@@ -1,0 +1,1 @@
+Zip the template folder and copy the zip into '%USERPROFILE%\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#'

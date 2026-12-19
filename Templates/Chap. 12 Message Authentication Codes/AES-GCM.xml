@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--File name: AES-GCM.xml-->
+  <!--Last edited: 2024.11.27-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--Language 'en' starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <title lang="en">AES-GCM</title>
+  <summary lang="en">Usage of the <i>AES-GCM</i></summary>
+  <description lang="en">The AES-GCM template is a template of authenticated encryption with associated data.</description>
+  <keywords>AEAD, AES, GCM, AES-GCM</keywords>
+  <replacements lang="en">
+    <replacement key="$m$" value="Message" />
+    <replacement key="$key$" value="Key" />
+    <replacement key="$mv$" value="MAC value" />
+    <replacement key="$IV$" value="IV" />
+    <replacement key="ac" value="AES-GCM" />
+    <replacement key="attacker" value="Attacker" />
+
+  </replacements>
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--The general section starts here:-->
+  <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <icon file="AES-GCM.png" />
+  <relevantPlugins>
+    <plugin name="AES-GCM" />
+  </relevantPlugins>
+</sample>

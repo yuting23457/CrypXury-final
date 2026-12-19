@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sample>
+	<title lang="en">EdDSA Signature</title>
+	<summary lang="en">
+		Usage of the <i>EdDSA Signature</i>
+	</summary>
+	<description lang="en">EdDSA (Edwards-Curve Digital Signature Algorithm) is a modern signature algorithm that ensures data integrity and authenticity using Edwards curves, such as Ed25519 and Ed448.</description>
+	<keywords>EdDSA, Signature, SHA-512, SHAKE-256, Elliptic Curve</keywords>
+	<replacements lang="en">
+		<replacement key="$message$" value="Message" />
+		<replacement key="$eddsasign$" value="EdDSA Signature" />
+		<replacement key="$eddsaverify$" value="EdDSA Verification" />
+		<replacement key="$kQ$" value="Public Key Q" />
+		<replacement key="$pubK$" value="E8FCA60C92F9F5E291CE50E843934F1AC9D4C3AD6C794C978A53A523070B6274" />
+		<replacement key="$priK$" value="740756C5EFA90493C74D27CF7AB1584BA88234B5A285E5AF169B727C76411B64" />
+		<replacement key="$kD$" value="Private Key D" />
+		<replacement key="$curve$" value="Curve Name" />
+		<replacement key="$curvename$" value="Ed25519" />
+		<replacement key="$msg$" value="The quick brown fox jumps over the lazy dog." />
+		<replacement key="$memo$" value="{\b EdDSA Signature Template Usage Guide}\line {\b Prerequisites: }EdDSA Key Pair: Public and private keys. Message: Text data or file to be signed.\line
+ {\b Steps:  }\line 1. Select Curve: Choose an Edwards curve (e.g., Ed25519 or Ed448).\line 2. Generate EdDSA Key Pair: Generate the public and private keys based on the selected curve.\line 
+ 3. Sign the Message: Hash the message. Sign the hash using the EdDSA private key to create the signature.\line 
+ 4. Verify the Signature: Hash the received message. Verify the signature using the EdDSA public key. If the signature is valid, the message is intact." />
+	</replacements>
+	<icon file="eddsasignature.png" />
+	<relevantPlugins>
+		<plugin name="EdDSASignature" />
+		<plugin name="EdDSAKeyGeneration" />
+	</relevantPlugins>
+</sample>

@@ -1,0 +1,46 @@
+<UserControl x:Class="CrypTool.Plugins.PKICertificateImport.PKICertificateImportPresentation"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="280" Width="430">
+    <Border Background="#EFF4F8" Padding="12">
+        <StackPanel>
+            <TextBlock Text="PKI Certificate Import"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Foreground="#0F172A"/>
+            <TextBlock x:Name="StatusText"
+                       Text="Status: Waiting"
+                       FontWeight="SemiBold"
+                       Margin="0,10,0,0"/>
+            <TextBlock x:Name="SubjectText"
+                       Text="Subject: -"
+                       TextWrapping="Wrap"
+                       Margin="0,6,0,0"/>
+            <TextBlock x:Name="IssuerText"
+                       Text="Issuer: -"
+                       TextWrapping="Wrap"
+                       Margin="0,4,0,0"/>
+            <TextBlock x:Name="SerialText"
+                       Text="Serial Number: -"
+                       Margin="0,4,0,0"/>
+            <TextBlock x:Name="LifecycleText"
+                       Text="Lifecycle Status: -"
+                       Margin="0,4,0,0"/>
+            <TextBlock x:Name="ImportPathText"
+                       Text="Import Path: -"
+                       TextWrapping="Wrap"
+                       Margin="0,4,0,0"/>
+            <Border Background="#FFFFFF"
+                    BorderBrush="#D6DEE8"
+                    BorderThickness="1"
+                    CornerRadius="6"
+                    Padding="8"
+                    Margin="0,10,0,0">
+                <TextBlock x:Name="HintText"
+                           Text="This component extracts the original CrypXury certificate text from a .cxcert file. It does not import DER, PEM, PFX, or PKCS#12 files."
+                           TextWrapping="Wrap"
+                           Foreground="#475569"/>
+            </Border>
+        </StackPanel>
+    </Border>
+</UserControl>

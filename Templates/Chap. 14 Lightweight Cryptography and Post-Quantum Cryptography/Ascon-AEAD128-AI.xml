@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sample>
+
+<!-- File name: ASCON-AEAD128-AI.xml -->
+<!-- Last edited: 2026.9.18 -->
+
+<!-- English -->
+<title lang="en">ASCON AEAD128-AI</title>
+
+<summary lang="en">
+Authenticated encryption using the <i>ASCON AEAD128</i> algorithm with AI-assisted learning and explanation.
+</summary>
+
+<description lang="en">
+ASCON AEAD128 is a lightweight authenticated encryption algorithm
+selected as part of the NIST LWC standardization process. It provides
+confidentiality, integrity, and authenticity for messages.
+
+You may provide:
+<ul>
+    <li><b>Key</b> (128-bit)</li>
+    <li><b>Nonce</b> (128-bit)</li>
+    <li><b>Plaintext</b> or <b>Ciphertext</b></li>
+    <li><b>Associated Data (AD)</b></li>
+</ul>
+
+This template also includes an AI teaching assistant that explains
+the cryptographic workflow, input/output data, parameters, and
+execution results. Users may ask follow-up questions to further
+understand the demonstrated cryptographic concepts.
+
+</description>
+
+<icon file="Ascon-AEAD128-AI.png"/>
+
+<relevantPlugins>
+    <plugin name="ASCON_AEAD128"/>
+    <plugin name="AI_try"/>
+    <plugin name="AI_follow"/>
+</relevantPlugins>
+
+</sample>
